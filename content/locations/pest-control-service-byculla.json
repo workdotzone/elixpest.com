@@ -1,0 +1,237 @@
+{
+  "slug": "pest-control-service-byculla",
+  "name": "Byculla",
+  "title": "Pest Control Services in Byculla",
+  "h1": "PEST CONTROL SERVICE BYCULLA",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pest Control in Byculla, Mazgaon and Nagpada Side"
+    },
+    {
+      "type": "p",
+      "text": "Byculla is an old, layered part of the island city, with the zoo and botanical garden, large hospitals, a wholesale vegetable market and residential lanes running towards Mazgaon and Agripada."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/uploads/2026/03/pest-control-services.webp",
+      "alt": "Pest control technicians in Byculla"
+    },
+    {
+      "type": "p",
+      "text": "Green cover and market waste sit unusually close together. Residents near the garden mention mosquitoes and lizards, while those near the market mention rats and flies."
+    },
+    {
+      "type": "h3",
+      "text": "Areas We Cover in Byculla"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Byculla market",
+        "Rani Baug zoo side",
+        "Clare Road",
+        "Sankli Street",
+        "Love Lane and Mazgaon border",
+        "JJ Hospital side"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Old apartments and railway-side housing"
+    },
+    {
+      "type": "p",
+      "text": "Many flats have generous balconies, stained wooden partitions and a service passage at the rear. We inspect partitions for borers and treat the passage, where garbage bins and washing areas are usually placed."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/row-building-pest-control.jpg",
+      "alt": "Pest control for row buildings in Byculla"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/flats-pest-control.jpg",
+      "alt": "Pest control for flats in Byculla"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/housing-society-pest.jpg",
+      "alt": "Pest control for housing societies in Byculla"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/bungalow-pest-control.jpg",
+      "alt": "Pest control for bungalows in Byculla"
+    },
+    {
+      "type": "h3",
+      "text": "Book Your Time Now!"
+    },
+    {
+      "type": "h3",
+      "text": "Hospitals, schools and vegetable traders"
+    },
+    {
+      "type": "p",
+      "text": "Hospital work calls for low-odour methods and clear notice to staff, ward by ward. Vegetable traders get the most from early drain cleaning followed by treatment, before the day’s stock arrives."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/hospitals-clinics.jpg",
+      "alt": "Pest control for hospitals and clinics in Byculla"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/schools-private-institutions.jpg",
+      "alt": "Pest control for schools and colleges in Byculla"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/food-retails-shop.jpg",
+      "alt": "Pest control for food shops in Byculla"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/supermarkets-hypermarket.jpg",
+      "alt": "Pest control for supermarkets in Byculla"
+    },
+    {
+      "type": "h2",
+      "text": "Common Pests in Byculla"
+    },
+    {
+      "type": "h3",
+      "text": "Fly Control in Byculla"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/house-fly-pest-control.jpg",
+      "alt": "Fly control in Byculla"
+    },
+    {
+      "type": "p",
+      "text": "Vegetable trimmings breed flies in a day or two. Cleared drains and covered bins come before any spray. Read more about our fly treatment.",
+      "links": [
+        {
+          "text": "fly treatment",
+          "to": "/fly-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Rodent Control in Byculla"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/rodent-control-services.jpg",
+      "alt": "Rodent control in Byculla"
+    },
+    {
+      "type": "p",
+      "text": "Market rats follow gutters to nearby compounds. Stations at the compound edge intercept them. Read more about our rodent treatment.",
+      "links": [
+        {
+          "text": "rodent treatment",
+          "to": "/rodent-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Mosquito Control in Byculla"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/mosquito-pest-control.jpg",
+      "alt": "Mosquito control in Byculla"
+    },
+    {
+      "type": "p",
+      "text": "Dense planting shades damp soil and containers. We check planters, tanks and gutters each time. Read more about our mosquito treatment.",
+      "links": [
+        {
+          "text": "mosquito treatment",
+          "to": "/mosquito-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Wood Borer Control in Byculla"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/wood-borer-control.jpg",
+      "alt": "Wood Borer control in Byculla"
+    },
+    {
+      "type": "p",
+      "text": "Wooden partitions in older flats often show pin holes near the floor. Injection treats them in place. Read more about our wood borer treatment.",
+      "links": [
+        {
+          "text": "wood borer treatment",
+          "to": "/wood-borer-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Byculla Pest Control Questions"
+    },
+    {
+      "type": "h3",
+      "text": "Do you treat hospital and clinic premises?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. The plan is agreed with your infection control or facility team, and patient areas are done when empty."
+    },
+    {
+      "type": "h3",
+      "text": "Why are flies worse near the market?"
+    },
+    {
+      "type": "p",
+      "text": "Fresh waste arrives daily, so breeding restarts daily. Keeping your own bins and drains clean limits how many settle at home."
+    },
+    {
+      "type": "h3",
+      "text": "Is Mazgaon covered with Byculla?"
+    },
+    {
+      "type": "p",
+      "text": "Yes, along with Love Lane, Clare Road and the Agripada side."
+    }
+  ],
+  "description": "Pest control in Byculla for homes, societies and offices — cockroach, termite, bed bug and rodent treatment, also serving Chinchpokli and Mumbai Central.",
+  "faq": [
+    {
+      "q": "Do you treat hospital and clinic premises?",
+      "a": "Yes. The plan is agreed with your infection control or facility team, and patient areas are done when empty."
+    },
+    {
+      "q": "Why are flies worse near the market?",
+      "a": "Fresh waste arrives daily, so breeding restarts daily. Keeping your own bins and drains clean limits how many settle at home."
+    },
+    {
+      "q": "Is Mazgaon covered with Byculla?",
+      "a": "Yes, along with Love Lane, Clare Road and the Agripada side."
+    }
+  ],
+  "city": "Byculla",
+  "areas": [
+    "Byculla market",
+    "Rani Baug zoo side",
+    "Clare Road",
+    "Sankli Street",
+    "Love Lane and Mazgaon border",
+    "JJ Hospital side"
+  ],
+  "nearby": [
+    "pest-control-services-chinchpokli",
+    "pest-control-services-mumbai-central",
+    "pest-control-services-masjid-bandar"
+  ]
+}

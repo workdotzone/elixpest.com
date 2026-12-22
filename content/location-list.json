@@ -1,0 +1,254 @@
+[
+  {
+    "slug": "pest-control-services-virar",
+    "name": "Virar"
+  },
+  {
+    "slug": "pest-control-services-nalasopara",
+    "name": "Nalasopara"
+  },
+  {
+    "slug": "pest-control-services-naigaon",
+    "name": "Naigaon"
+  },
+  {
+    "slug": "pest-control-services-vasai",
+    "name": "Vasai"
+  },
+  {
+    "slug": "pest-control-services-bhayandar",
+    "name": "Bhayandar"
+  },
+  {
+    "slug": "pest-control-services-mira-road",
+    "name": "Mira Road"
+  },
+  {
+    "slug": "pest-control-services-dahisar",
+    "name": "Dahisar"
+  },
+  {
+    "slug": "pest-control-services-borivali",
+    "name": "Borivali"
+  },
+  {
+    "slug": "pest-control-services-kandivali",
+    "name": "Kandivali"
+  },
+  {
+    "slug": "pest-control-services-malad",
+    "name": "Malad"
+  },
+  {
+    "slug": "pest-control-services-goregaon",
+    "name": "Goregaon"
+  },
+  {
+    "slug": "pest-control-services-jogeshwari",
+    "name": "Jogeshwari"
+  },
+  {
+    "slug": "pest-control-services-andheri",
+    "name": "Andheri"
+  },
+  {
+    "slug": "pest-control-services-vile-parle",
+    "name": "Vile Parle"
+  },
+  {
+    "slug": "pest-control-services-juhu",
+    "name": "Juhu"
+  },
+  {
+    "slug": "pest-control-services-santacruz",
+    "name": "Santacruz"
+  },
+  {
+    "slug": "pest-control-services-khar",
+    "name": "Khar Road"
+  },
+  {
+    "slug": "pest-control-services-bandra",
+    "name": "Bandra"
+  },
+  {
+    "slug": "pest-control-services-mahim",
+    "name": "Mahim"
+  },
+  {
+    "slug": "pest-control-services-matunga",
+    "name": "Matunga"
+  },
+  {
+    "slug": "pest-control-services-dadar",
+    "name": "Dadar"
+  },
+  {
+    "slug": "pest-control-services-prabhadevi",
+    "name": "Prabhadevi"
+  },
+  {
+    "slug": "pest-control-services-lower-parel",
+    "name": "Lower Parel"
+  },
+  {
+    "slug": "pest-control-services-mumbai-central",
+    "name": "Mumbai Central"
+  },
+  {
+    "slug": "pest-control-services-grant-road",
+    "name": "Grant Road"
+  },
+  {
+    "slug": "pest-control-services-fort",
+    "name": "Fort"
+  },
+  {
+    "slug": "pest-control-services-marine-lines",
+    "name": "Marine Lines"
+  },
+  {
+    "slug": "pest-control-services-charni-road",
+    "name": "Charni Road"
+  },
+  {
+    "slug": "pest-control-services-nariman-point",
+    "name": "Nariman Point"
+  },
+  {
+    "slug": "pest-control-services-churchgate",
+    "name": "Churchgate"
+  },
+  {
+    "slug": "pest-control-services-thane",
+    "name": "Thane"
+  },
+  {
+    "slug": "pest-control-services-kurla",
+    "name": "Kurla"
+  },
+  {
+    "slug": "pest-control-services-chembur",
+    "name": "Chembur"
+  },
+  {
+    "slug": "pest-control-services-sion",
+    "name": "Sion"
+  },
+  {
+    "slug": "pest-control-services-mulund",
+    "name": "Mulund"
+  },
+  {
+    "slug": "pest-control-services-bhandup",
+    "name": "Bhandup"
+  },
+  {
+    "slug": "pest-control-services-kanjurmarg",
+    "name": "Kanjurmarg"
+  },
+  {
+    "slug": "pest-control-services-kalwa",
+    "name": "Kalwa"
+  },
+  {
+    "slug": "pest-control-services-mumbra",
+    "name": "Mumbra"
+  },
+  {
+    "slug": "pest-control-service-vikhroli",
+    "name": "Vikhroli"
+  },
+  {
+    "slug": "pest-control-service-diva",
+    "name": "Diva"
+  },
+  {
+    "slug": "pest-control-services-kopar-khairane",
+    "name": "Kopar Khairane"
+  },
+  {
+    "slug": "pest-control-services-ghatkopar",
+    "name": "Ghatkopar"
+  },
+  {
+    "slug": "pest-control-services-vidyavihar",
+    "name": "Vidyavihar"
+  },
+  {
+    "slug": "pest-control-services-belapur",
+    "name": "Belapur"
+  },
+  {
+    "slug": "pest-control-services-cst",
+    "name": "CST"
+  },
+  {
+    "slug": "pest-control-services-masjid-bandar",
+    "name": "Masjid Bandar (Bunder)"
+  },
+  {
+    "slug": "pest-control-service-byculla",
+    "name": "Byculla"
+  },
+  {
+    "slug": "pest-control-services-chinchpokli",
+    "name": "Chinchpokli"
+  },
+  {
+    "slug": "pest-control-services-ghansoli",
+    "name": "Ghansoli"
+  },
+  {
+    "slug": "pest-control-services-dombivli",
+    "name": "Dombivli"
+  },
+  {
+    "slug": "pest-control-services-thakurli",
+    "name": "Thakurli"
+  },
+  {
+    "slug": "pest-control-services-kalyan",
+    "name": "Kalyan"
+  },
+  {
+    "slug": "pest-control-services-kharghar",
+    "name": "Kharghar"
+  },
+  {
+    "slug": "pest-control-services-nerul",
+    "name": "Nerul"
+  },
+  {
+    "slug": "pest-control-services-roha",
+    "name": "Roha"
+  },
+  {
+    "slug": "pest-control-services-vashi",
+    "name": "Vashi"
+  },
+  {
+    "slug": "pest-control-services-airoli",
+    "name": "Airoli"
+  },
+  {
+    "slug": "pest-control-services-navi-mumbai",
+    "name": "Navi Mumbai"
+  },
+  {
+    "slug": "pest-control-services-panvel",
+    "name": "Panvel"
+  },
+  {
+    "slug": "pest-control-services-mumbai",
+    "name": "Mumbai"
+  },
+  {
+    "slug": "pest-control-services-pune",
+    "name": "Pune"
+  },
+  {
+    "slug": "pest-control-service-worli",
+    "name": "Worli"
+  }
+]

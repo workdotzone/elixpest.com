@@ -1,0 +1,95 @@
+{
+  "slug": "is-pest-control-safe-for-babies-and-pets",
+  "title": "Is Pest Control Safe for Babies, Pregnant Women and Pets?",
+  "metaTitle": "Is Pest Control Safe for Babies and Pets?",
+  "description": "What is actually used in a home pest control treatment, which services need you to step out, safe waiting times, and how to prepare with an infant or pets.",
+  "date": "2026-06-03",
+  "category": "Pest Control Tips",
+  "image": "/wp-content/uploads/2026/03/residential-pest.webp",
+  "excerpt": "The honest answer: most home treatments are safe with sensible precautions, and the precautions differ by service. Here they are, service by service.",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "This is the most common question we get from families in Mumbai, and it deserves a specific answer rather than a reassuring one. What matters is which treatment is being done, which formulation is used, and how long you stay out of the treated area."
+    },
+    {
+      "type": "h2",
+      "text": "Gel Treatments - The Safest Option Indoors"
+    },
+    {
+      "type": "p",
+      "text": "Cockroach and ant gel is placed as tiny dots inside crevices, hinge points and under platforms. There are no fumes, nothing airborne, and nothing on open surfaces. Homes with infants, elderly members or pets can be occupied normally during and after the treatment - the only rule is that the gel points stay out of reach, which the technician handles by placement."
+    },
+    {
+      "type": "h2",
+      "text": "Spray and Bed Bug Treatments - Step Out for a Few Hours"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Stay out of the treated rooms for four to six hours while the application dries.",
+        "Keep windows open afterwards for 30 minutes of cross-ventilation.",
+        "Wash bed linen and covers before use.",
+        "Cover fish tanks and switch off aerators during and after spraying.",
+        "Keep cats out for longer - they groom constantly and are more sensitive."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Fogging and Outdoor Work"
+    },
+    {
+      "type": "p",
+      "text": "Mosquito fogging in gardens, basements and compounds should be scheduled when children are not playing outside, with a two-hour gap before the area is used again. Indoor space spraying is rarely needed in a home and we avoid it where a targeted treatment will do."
+    },
+    {
+      "type": "h2",
+      "text": "Preparing a Home With an Infant"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Tell us in advance - it changes which formulation and method we choose.",
+        "Move cots, feeding equipment, toys and bottles out of the rooms being treated.",
+        "Cover the water filter, open utensils and food containers.",
+        "Plan the visit for a morning slot so the flat is fully ventilated by evening.",
+        "Wipe accessible surfaces such as low tables and window sills once you return."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What Makes a Treatment Unsafe"
+    },
+    {
+      "type": "p",
+      "text": "Not the service itself, but shortcuts: unapproved or kerosene-diluted chemicals, over-dosing to make a strong smell feel like effectiveness, spraying open surfaces in a kitchen, and untrained staff with no protective equipment. Ask which chemical is being used and at what dilution; a legitimate operator will tell you and put it on the report."
+    },
+    {
+      "type": "p",
+      "text": "Elix Pest uses CIB-approved, odour-controlled formulations, and our technicians are trained and background verified before entering a home."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need to leave my house during pest control?",
+      "a": "Not for gel treatments - you can stay at home. For spray and bed bug treatments, stay out of the treated rooms for four to six hours and ventilate afterwards."
+    },
+    {
+      "q": "Is pest control safe during pregnancy?",
+      "a": "Gel and bait-based treatments are the safest choice and need no evacuation. If a spray treatment is unavoidable, we recommend spending the day elsewhere and ventilating the flat before returning."
+    },
+    {
+      "q": "Is pest control safe for dogs and cats?",
+      "a": "Yes, with precautions. Keep pets out of treated rooms until surfaces are dry, remove bowls and bedding beforehand, cover aquariums, and keep cats away longer since they groom constantly."
+    },
+    {
+      "q": "How long after treatment can I clean the floor?",
+      "a": "Wait at least a day before mopping treated areas so the residual film stays effective; you can wipe kitchen platforms and dining surfaces as soon as the treatment has dried."
+    }
+  ],
+  "related": [
+    "/residential-pest-control",
+    "/cockroach-pest-control",
+    "/booknow"
+  ]
+}

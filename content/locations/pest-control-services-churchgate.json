@@ -1,0 +1,237 @@
+{
+  "slug": "pest-control-services-churchgate",
+  "name": "Churchgate",
+  "title": "Pest Control Services in Churchgate",
+  "h1": "PEST CONTROL SERVICES IN CHURCHGATE",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pest Control in Churchgate for Homes, Colleges and Offices"
+    },
+    {
+      "type": "p",
+      "text": "Churchgate pairs the busy railway terminus with a calm grid of Art Deco buildings around the Oval Maidan. Colleges, clubs, long-running restaurants and professional offices fill the streets between."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/uploads/2026/03/pest-control-services.webp",
+      "alt": "Pest control technicians in Churchgate"
+    },
+    {
+      "type": "p",
+      "text": "Buildings here are well kept but old. Pipes run in shared open shafts at the back, and many offices occupy converted flats with a pantry where the kitchen used to be."
+    },
+    {
+      "type": "h3",
+      "text": "Areas We Cover in Churchgate"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Veer Nariman Road",
+        "Maharshi Karve Road",
+        "Dinshaw Vachha Road",
+        "Oval Maidan side",
+        "Churchgate station subway area",
+        "A, B and C Roads"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Heritage flats with open shafts"
+    },
+    {
+      "type": "p",
+      "text": "The rear shaft is where most trouble collects. We treat pipe entry points on each floor and check that wire mesh over bathroom windows is still whole. Inside, polished wood is examined without disturbing the finish."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/row-building-pest-control.jpg",
+      "alt": "Pest control for row buildings in Churchgate"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/flats-pest-control.jpg",
+      "alt": "Pest control for flats in Churchgate"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/housing-society-pest.jpg",
+      "alt": "Pest control for housing societies in Churchgate"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/bungalow-pest-control.jpg",
+      "alt": "Pest control for bungalows in Churchgate"
+    },
+    {
+      "type": "h3",
+      "text": "Book Your Time Now!"
+    },
+    {
+      "type": "h3",
+      "text": "Canteens, chambers and law offices"
+    },
+    {
+      "type": "p",
+      "text": "Files and case papers attract rats and silverfish, while canteens attract cockroaches and flies. For chambers we use traps and dry treatment near paper. College canteens are best treated in a break between terms."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/schools-private-institutions.jpg",
+      "alt": "Pest control for schools and colleges in Churchgate"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/it-sector.jpg",
+      "alt": "Pest control for IT offices in Churchgate"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/government-office.jpg",
+      "alt": "Pest control for government offices in Churchgate"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/restaurant-pest.jpg",
+      "alt": "Pest control for restaurants in Churchgate"
+    },
+    {
+      "type": "h2",
+      "text": "Common Pests in Churchgate"
+    },
+    {
+      "type": "h3",
+      "text": "Cockroach Control in Churchgate"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/pest-control-for-cockroach.jpg",
+      "alt": "Cockroach control in Churchgate"
+    },
+    {
+      "type": "p",
+      "text": "Pantry cupboards in converted flats often hide old pipe openings. We gel the joints and ask for the opening to be sealed. Read more about our cockroach treatment.",
+      "links": [
+        {
+          "text": "cockroach treatment",
+          "to": "/cockroach-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Rodent Control in Churchgate"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/rodent-control-services.jpg",
+      "alt": "Rodent control in Churchgate"
+    },
+    {
+      "type": "p",
+      "text": "Paper files make nesting material. Closed cabinets and traps along the wall protect records. Read more about our rodent treatment.",
+      "links": [
+        {
+          "text": "rodent treatment",
+          "to": "/rodent-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Lizard Control in Churchgate"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/lizard-pest-control.jpg",
+      "alt": "Lizard control in Churchgate"
+    },
+    {
+      "type": "p",
+      "text": "Lights near shaft windows bring insects and lizards. Mesh repair does half the job. Read more about our lizard treatment.",
+      "links": [
+        {
+          "text": "lizard treatment",
+          "to": "/lizard-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Mosquito Control in Churchgate"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/mosquito-pest-control.jpg",
+      "alt": "Mosquito control in Churchgate"
+    },
+    {
+      "type": "p",
+      "text": "Unused terrace tanks and clogged gutters breed mosquitoes even in clean lanes. Read more about our mosquito treatment.",
+      "links": [
+        {
+          "text": "mosquito treatment",
+          "to": "/mosquito-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Churchgate Pest Control Questions"
+    },
+    {
+      "type": "h3",
+      "text": "Can you work around legal files and archives?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. We keep liquids away from paper and use traps, monitors and dry methods."
+    },
+    {
+      "type": "h3",
+      "text": "Is evening or weekend service possible for offices?"
+    },
+    {
+      "type": "p",
+      "text": "Yes, share your building’s access hours so the pass and lift can be arranged."
+    },
+    {
+      "type": "h3",
+      "text": "Do college canteens need a different plan?"
+    },
+    {
+      "type": "p",
+      "text": "They do. A full treatment during holidays and lighter monthly checks in term time works well."
+    }
+  ],
+  "description": "Pest control in Churchgate for homes, societies and offices — cockroach, termite, bed bug and rodent treatment, also serving Nariman Point and Marine Lines.",
+  "faq": [
+    {
+      "q": "Can you work around legal files and archives?",
+      "a": "Yes. We keep liquids away from paper and use traps, monitors and dry methods."
+    },
+    {
+      "q": "Is evening or weekend service possible for offices?",
+      "a": "Yes, share your building’s access hours so the pass and lift can be arranged."
+    },
+    {
+      "q": "Do college canteens need a different plan?",
+      "a": "They do. A full treatment during holidays and lighter monthly checks in term time works well."
+    }
+  ],
+  "city": "Churchgate",
+  "areas": [
+    "Veer Nariman Road",
+    "Maharshi Karve Road",
+    "Dinshaw Vachha Road",
+    "Oval Maidan side",
+    "Churchgate station subway area",
+    "A, B and C Roads"
+  ],
+  "nearby": [
+    "pest-control-services-nariman-point",
+    "pest-control-services-marine-lines",
+    "pest-control-services-fort"
+  ]
+}

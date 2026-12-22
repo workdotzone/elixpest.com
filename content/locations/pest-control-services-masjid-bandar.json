@@ -1,0 +1,237 @@
+{
+  "slug": "pest-control-services-masjid-bandar",
+  "name": "Masjid Bandar (Bunder)",
+  "title": "Pest Control Services in Masjid Bandar (Bunder)",
+  "h1": "PEST CONTROL SERVICES IN MASJID BANDAR (BUNDER)",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pest Control in Masjid Bandar for Godowns and Homes"
+    },
+    {
+      "type": "p",
+      "text": "Masjid Bandar has traded in grain, spices, dry fruit, dyes and metal for generations. Narrow streets are lined with tall old buildings where the ground floors hold shops, the middle floors hold stock and families live above."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/uploads/2026/03/pest-control-services.webp",
+      "alt": "Pest control technicians in Masjid Bandar"
+    },
+    {
+      "type": "p",
+      "text": "Stored food is what sets this place apart. Weevils, beetles and moths breed in the goods themselves, while rats feed on spillage, so storage practice matters as much as chemicals."
+    },
+    {
+      "type": "h3",
+      "text": "Areas We Cover in Masjid Bandar"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Dana Bunder",
+        "Narsi Natha Street",
+        "Yusuf Meherally Road",
+        "Kazi Sayed Street",
+        "Chinch Bunder",
+        "Mohammed Ali Road side"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Families living above the trade"
+    },
+    {
+      "type": "p",
+      "text": "Residents on upper floors ask mostly about rats on the stairs and cockroaches in shared toilets. We treat those common areas, advise on closing door gaps and use traps in homes with children."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/row-building-pest-control.jpg",
+      "alt": "Pest control for row buildings in Masjid Bandar"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/flats-pest-control.jpg",
+      "alt": "Pest control for flats in Masjid Bandar"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/housing-society-pest.jpg",
+      "alt": "Pest control for housing societies in Masjid Bandar"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/bungalow-pest-control.jpg",
+      "alt": "Pest control for bungalows in Masjid Bandar"
+    },
+    {
+      "type": "h3",
+      "text": "Book Your Time Now!"
+    },
+    {
+      "type": "h3",
+      "text": "Grain, spice and dry fruit storage"
+    },
+    {
+      "type": "p",
+      "text": "We inspect stock in rows and separate infested bags from clean ones. Pallets, a clear gap beside the wall and daily sweeping make a real difference. Goods themselves are not sprayed, and any stock that needs specialist fumigation is flagged to you."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/logistics-supply-chain.jpg",
+      "alt": "Pest control for warehouses in Masjid Bandar"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/supermarkets-hypermarket.jpg",
+      "alt": "Pest control for supermarkets in Masjid Bandar"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/food-retails-shop.jpg",
+      "alt": "Pest control for food shops in Masjid Bandar"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/food-processing-plants.jpg",
+      "alt": "Pest control for food processing units in Masjid Bandar"
+    },
+    {
+      "type": "h2",
+      "text": "Common Pests in Masjid Bandar"
+    },
+    {
+      "type": "h3",
+      "text": "Rodent Control in Masjid Bandar"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/rodent-control-services.jpg",
+      "alt": "Rodent control in Masjid Bandar"
+    },
+    {
+      "type": "p",
+      "text": "Torn sacks and spillage feed large rat populations. Monitoring points are numbered so activity can be compared at each check. Read more about our rodent treatment.",
+      "links": [
+        {
+          "text": "rodent treatment",
+          "to": "/rodent-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Cockroach Control in Masjid Bandar"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/pest-control-for-cockroach.jpg",
+      "alt": "Cockroach control in Masjid Bandar"
+    },
+    {
+      "type": "p",
+      "text": "Damp stairwells and old toilets feed cockroaches into shops and homes. Drains are treated first. Read more about our cockroach treatment.",
+      "links": [
+        {
+          "text": "cockroach treatment",
+          "to": "/cockroach-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Termite Control in Masjid Bandar"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/post-pre-termite-control.jpg",
+      "alt": "Termite control in Masjid Bandar"
+    },
+    {
+      "type": "p",
+      "text": "Timber floors loaded with stock should be checked from below for tubes and hollow sounds. Read more about our termite treatment.",
+      "links": [
+        {
+          "text": "termite treatment",
+          "to": "/termite-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Spider Control in Masjid Bandar"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/spider-pest-control.jpg",
+      "alt": "Spider control in Masjid Bandar"
+    },
+    {
+      "type": "p",
+      "text": "Rarely moved stock gathers heavy webs, which also catch grain dust. We clear and treat racks when they are empty. Read more about our spider treatment.",
+      "links": [
+        {
+          "text": "spider treatment",
+          "to": "/spider-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Masjid Bandar Pest Control Questions"
+    },
+    {
+      "type": "h3",
+      "text": "Do you spray food grains or spices?"
+    },
+    {
+      "type": "p",
+      "text": "No. We treat the building, racks and gaps. Infested stock is separated and handled on specialist advice."
+    },
+    {
+      "type": "h3",
+      "text": "What storage changes help the most?"
+    },
+    {
+      "type": "p",
+      "text": "Keep sacks on pallets, leave space beside the wall, sweep spillage daily and use older stock first."
+    },
+    {
+      "type": "h3",
+      "text": "Can a loaded godown be treated?"
+    },
+    {
+      "type": "p",
+      "text": "Partly. Walls and aisles can be done now, with hidden sections covered as stock moves out."
+    }
+  ],
+  "description": "Pest control in Masjid Bandar (Bunder) for homes, societies and offices — cockroach, termite, bed bug and rodent treatment, also serving CST and Byculla.",
+  "faq": [
+    {
+      "q": "Do you spray food grains or spices?",
+      "a": "No. We treat the building, racks and gaps. Infested stock is separated and handled on specialist advice."
+    },
+    {
+      "q": "What storage changes help the most?",
+      "a": "Keep sacks on pallets, leave space beside the wall, sweep spillage daily and use older stock first."
+    },
+    {
+      "q": "Can a loaded godown be treated?",
+      "a": "Partly. Walls and aisles can be done now, with hidden sections covered as stock moves out."
+    }
+  ],
+  "city": "Masjid Bandar",
+  "areas": [
+    "Dana Bunder",
+    "Narsi Natha Street",
+    "Yusuf Meherally Road",
+    "Kazi Sayed Street",
+    "Chinch Bunder",
+    "Mohammed Ali Road side"
+  ],
+  "nearby": [
+    "pest-control-services-cst",
+    "pest-control-service-byculla",
+    "pest-control-services-fort"
+  ]
+}

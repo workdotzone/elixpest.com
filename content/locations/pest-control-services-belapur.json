@@ -1,0 +1,237 @@
+{
+  "slug": "pest-control-services-belapur",
+  "name": "Belapur",
+  "title": "Pest Control Services in Belapur",
+  "h1": "PEST CONTROL SERVICES IN BELAPUR",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pest Control in CBD Belapur"
+    },
+    {
+      "type": "p",
+      "text": "CBD Belapur is the administrative centre of Navi Mumbai, with government offices, banks and corporate towers near the station. Behind them are quiet housing sectors, the low houses of Artist’s Village and bungalows on Parsik Hill."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/uploads/2026/03/pest-control-services.webp",
+      "alt": "Pest control technicians in Belapur"
+    },
+    {
+      "type": "p",
+      "text": "Offices fall silent in the evening and on weekends, while homes come alive. We split our Belapur schedule in the same way."
+    },
+    {
+      "type": "h3",
+      "text": "Areas We Cover in Belapur"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Sector 11 and Sector 15",
+        "Artist’s Village",
+        "Parsik Hill",
+        "Konkan Bhavan and office complexes",
+        "Agroli and Shahbaz villages",
+        "Palm Beach Road end"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Artist’s Village and hill bungalows"
+    },
+    {
+      "type": "p",
+      "text": "Homes in Artist’s Village share small courtyards, with tiled roofs and plenty of exposed wood. We check roof edges, courtyard drains and garden walls together, as the houses are close enough to pass pests along."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/row-building-pest-control.jpg",
+      "alt": "Pest control for row buildings in Belapur"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/flats-pest-control.jpg",
+      "alt": "Pest control for flats in Belapur"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/housing-society-pest.jpg",
+      "alt": "Pest control for housing societies in Belapur"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/bungalow-pest-control.jpg",
+      "alt": "Pest control for bungalows in Belapur"
+    },
+    {
+      "type": "h3",
+      "text": "Book Your Time Now!"
+    },
+    {
+      "type": "h3",
+      "text": "Government and corporate offices"
+    },
+    {
+      "type": "p",
+      "text": "Record rooms are the weak point in most government premises, with paper stacked against outer walls. We suggest raised racks, termite inspection and rodent traps, with work done outside public hours."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/government-office.jpg",
+      "alt": "Pest control for government offices in Belapur"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/it-sector.jpg",
+      "alt": "Pest control for IT offices in Belapur"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/hospitals-clinics.jpg",
+      "alt": "Pest control for hospitals and clinics in Belapur"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/food-retails-shop.jpg",
+      "alt": "Pest control for food shops in Belapur"
+    },
+    {
+      "type": "h2",
+      "text": "Common Pests in Belapur"
+    },
+    {
+      "type": "h3",
+      "text": "Termite Control in Belapur"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/post-pre-termite-control.jpg",
+      "alt": "Termite control in Belapur"
+    },
+    {
+      "type": "p",
+      "text": "Paper stacked on the floor against a damp wall is at real risk. Raise it, then treat the wall junction. Read more about our termite treatment.",
+      "links": [
+        {
+          "text": "termite treatment",
+          "to": "/termite-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Rodent Control in Belapur"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/rodent-control-services.jpg",
+      "alt": "Rodent control in Belapur"
+    },
+    {
+      "type": "p",
+      "text": "Tea points and lunch rooms keep office rats fed. Emptying bins at night makes trapping work faster. Read more about our rodent treatment.",
+      "links": [
+        {
+          "text": "rodent treatment",
+          "to": "/rodent-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Spider Control in Belapur"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/spider-pest-control.jpg",
+      "alt": "Spider control in Belapur"
+    },
+    {
+      "type": "p",
+      "text": "Hill bungalows and open stairwells collect webs. Removal and corner treatment are done together. Read more about our spider treatment.",
+      "links": [
+        {
+          "text": "spider treatment",
+          "to": "/spider-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Mosquito Control in Belapur"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/mosquito-pest-control.jpg",
+      "alt": "Mosquito control in Belapur"
+    },
+    {
+      "type": "p",
+      "text": "Courtyard pots and hill drainage pools breed mosquitoes. Walk the courtyard weekly during the rains. Read more about our mosquito treatment.",
+      "links": [
+        {
+          "text": "mosquito treatment",
+          "to": "/mosquito-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Belapur Pest Control Questions"
+    },
+    {
+      "type": "h3",
+      "text": "Can record rooms be treated without removing every file?"
+    },
+    {
+      "type": "p",
+      "text": "We start with the outer walls and floor line. Files are moved in sections only where activity is found."
+    },
+    {
+      "type": "h3",
+      "text": "Do you treat homes in Artist’s Village?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. If neighbours can join, the shared courtyard is treated once for everyone."
+    },
+    {
+      "type": "h3",
+      "text": "Is Parsik Hill included?"
+    },
+    {
+      "type": "p",
+      "text": "Yes, along with the Belapur sectors, Agroli and Shahbaz."
+    }
+  ],
+  "description": "Pest control in Belapur for homes, societies and offices — cockroach, termite, bed bug and rodent treatment, also serving Nerul and Kharghar.",
+  "faq": [
+    {
+      "q": "Can record rooms be treated without removing every file?",
+      "a": "We start with the outer walls and floor line. Files are moved in sections only where activity is found."
+    },
+    {
+      "q": "Do you treat homes in Artist’s Village?",
+      "a": "Yes. If neighbours can join, the shared courtyard is treated once for everyone."
+    },
+    {
+      "q": "Is Parsik Hill included?",
+      "a": "Yes, along with the Belapur sectors, Agroli and Shahbaz."
+    }
+  ],
+  "city": "Belapur",
+  "areas": [
+    "Sector 11 and Sector 15",
+    "Artist’s Village",
+    "Parsik Hill",
+    "Konkan Bhavan and office complexes",
+    "Agroli and Shahbaz villages",
+    "Palm Beach Road end"
+  ],
+  "nearby": [
+    "pest-control-services-nerul",
+    "pest-control-services-kharghar",
+    "pest-control-services-vashi"
+  ]
+}

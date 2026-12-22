@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --color-theme-colored: #202c45;
+  --color-theme-colored2: #f2184f;
+  --font-roboto: var(--font-body), sans-serif;
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    color: #333;
+    font-family: var(--font-slab), serif;
+    font-weight: 600;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  /* Let height classes such as h-10 set the width of logos and badges. */
+  img {
+    width: auto;
+  }
+}
+
+body {
+  color: #555;
+  background: #fff;
+  font-family: var(--font-body), sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+html {
+  scroll-behavior: smooth;
+}
+a {
+  transition: color 0.2s;
+}
+
+/* Brand colours must win over the default heading and link colours. */
+.bg-theme-colored { background-color: #202c45 !important; }
+.bg-theme-colored2 { background-color: #f2184f !important; }
+.text-theme-colored { color: #202c45 !important; }
+.text-theme-colored2 { color: #f2184f !important; }
+.border-theme-colored2 { border-color: #f2184f !important; }
+.hover\:bg-theme-colored2:hover { background-color: #f2184f !important; }
+.hover\:text-theme-colored2:hover { color: #f2184f !important; }
+
+.container {
+  max-width: 1170px;
+}
+
+.elix-nav {
+  background-color: #0000001f;
+}
+/* Scrolled links are white, so the bar behind them has to be dark. */
+.elix-nav.elix-nav-scrolled {
+  background-color: #2d2d2d;
+}
+.elix-logo {
+  width: 223px;
+  max-width: none;
+  height: auto;
+  margin: -47px 0;
+}
+.elix-logo.elix-logo-scrolled {
+  width: 160px;
+  margin: 6px 0;
+}
+.elix-hero {
+  height: 600px;
+}
+.elix-hero-arrow {
+  opacity: 0;
+}
+.elix-hero:hover .elix-hero-arrow,
+.elix-hero-arrow:focus-visible {
+  opacity: 1;
+}
+.elix-dropdown:focus-within > div {
+  opacity: 1;
+  visibility: visible;
+}
+@media (width <= 767px) {
+  .elix-nav {
+    background-color: #2d2d2d;
+  }
+  .elix-logo,
+  .elix-logo.elix-logo-scrolled {
+    width: 150px;
+    margin: -31px 0;
+  }
+  .elix-hero {
+    height: 325px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
