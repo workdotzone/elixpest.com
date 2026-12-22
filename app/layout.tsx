@@ -16,6 +16,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: site.name,
   applicationName: site.name,
+  // Google Search Console ownership; removing it un-verifies the site.
+  verification: { google: "pSuqM9GwlN0uKVwEYlR-XNLYhOPTWxp4A7UB7cLM_-A" },
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
