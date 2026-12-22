@@ -355,7 +355,7 @@ export default function Header() {
             <button
               type="button"
               aria-expanded={menuOpen}
-              className="md:hidden relative z-50"
+              className="lg:hidden relative z-50"
               style={{
                 background: "none",
                 border: "none",
@@ -369,13 +369,12 @@ export default function Header() {
             >
               <i className={`fa ${menuOpen ? "fa-times" : "fa-bars"}`} />
             </button>
-            <nav className="hidden md:block">
+            <nav className="hidden lg:block">
               <ul
-                className="flex items-center m-0 p-0"
+                className="flex items-center gap-0 xl:gap-1 m-0 p-0"
                 style={{
                   listStyle: "none",
                   height: "71px",
-                  gap: "4px",
                 }}
               >
                 <NavLink label="Home" path="/" active={isActive("/")} linkColor={linkColor} />
@@ -428,10 +427,9 @@ export default function Header() {
                     />
                   </Link>
                   <div
-                    className="absolute opacity-0 invisible group-hover:opacity-100 group-hover:visible"
+                    className="absolute -left-[90px] xl:left-0 opacity-0 invisible group-hover:opacity-100 group-hover:visible"
                     style={{
                       top: "100%",
-                      left: 0,
                       width: "760px",
                       backgroundColor: "#fff",
                       boxShadow: "0 8px 30px rgba(0,0,0,0.15)",
@@ -657,7 +655,7 @@ export default function Header() {
           transition: "transform 0.3s ease",
           zIndex: 49,
         }}
-        className="md:hidden"
+        className="lg:hidden"
       >
         <ul
           style={{

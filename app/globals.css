@@ -84,7 +84,15 @@ a {
   opacity: 1;
   visibility: visible;
 }
-@media (width <= 767px) {
+/* Small laptops: a smaller logo leaves room for the whole menu. */
+@media (1024px <= width < 1280px) {
+  .elix-logo:not(.elix-logo-scrolled) {
+    width: 180px;
+    margin: -38px 0;
+  }
+}
+/* Tap menu, matching the lg: classes in Header. */
+@media (width < 1024px) {
   .elix-nav {
     background-color: #2d2d2d;
   }
@@ -93,6 +101,14 @@ a {
     width: 150px;
     margin: -31px 0;
   }
+}
+/* One-line top bar here, so keep the full bar height to meet the page. */
+@media (768px <= width < 1024px) {
+  .elix-nav > div > div {
+    min-height: 71px;
+  }
+}
+@media (width <= 767px) {
   .elix-hero {
     height: 325px;
   }
