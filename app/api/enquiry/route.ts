@@ -64,7 +64,9 @@ export async function POST(request: Request) {
     });
     return Response.json({ sent: true });
   } catch (error) {
-    console.error("Enquiry email failed:", error);
+    // Helps spot a wrong setting without ever logging the password.
+    const shape = /^[a-z]{16}$/i.test(pass) ? "16 letters, as expected" : "NOT 16 letters";
+    console.error(`Enquiry email failed. GMAIL_USER is "${user}"; app password is ${shape}.`, error);
     return Response.json({ sent: false }, { status: 502 });
   }
 }
