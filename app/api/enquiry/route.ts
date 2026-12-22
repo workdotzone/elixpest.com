@@ -1,6 +1,8 @@
-// Emails a copy of an enquiry to the business through Resend. The enquiry itself
-// is already saved in Supabase, so a failure here never loses it.
-// Needs RESEND_API_KEY and ENQUIRY_EMAIL_TO; see README.md.
+import nodemailer from "nodemailer";
+
+// Emails a copy of an enquiry to the business from its own Gmail account. The
+// enquiry itself is already saved in Supabase, so a failure here never loses it.
+// Needs GMAIL_USER and GMAIL_APP_PASSWORD; see README.md.
 const limits = {
   name: 100,
   email: 200,
@@ -11,9 +13,11 @@ const limits = {
 } as const;
 
 export async function POST(request: Request) {
-  const { RESEND_API_KEY, ENQUIRY_EMAIL_TO, ENQUIRY_EMAIL_FROM, RESEND_API_URL } = process.env;
-  if (!RESEND_API_KEY || !ENQUIRY_EMAIL_TO) {
-    console.error("Enquiry email is not set up: RESEND_API_KEY or ENQUIRY_EMAIL_TO is missing.");
+  const user = process.env.GMAIL_USER?.trim();
+  // Google shows the app password in groups of four; the spaces are not part of it.
+  const pass = process.env.GMAIL_APP_PASSWORD?.replace(/\s/g, "");
+  if (!user || !pass) {
+    console.error("Enquiry email is not set up: GMAIL_USER or GMAIL_APP_PASSWORD is missing.");
     return Response.json({ sent: false }, { status: 503 });
   }
 
@@ -29,34 +33,35 @@ export async function POST(request: Request) {
     return Response.json({ sent: false }, { status: 400 });
   }
 
+  const transport = nodemailer.createTransport({
+    // SMTP_HOST and SMTP_PORT are only for testing against a local mail server.
+    host: process.env.SMTP_HOST ?? "smtp.gmail.com",
+    port: Number(process.env.SMTP_PORT ?? 465),
+    secure: !process.env.SMTP_HOST,
+    auth: { user, pass },
+    connectionTimeout: 8000,
+    greetingTimeout: 8000,
+    socketTimeout: 8000,
+  });
   try {
-    const response = await fetch(RESEND_API_URL ?? "https://api.resend.com/emails", {
-      method: "POST",
-      headers: { Authorization: `Bearer ${RESEND_API_KEY}`, "Content-Type": "application/json" },
-      body: JSON.stringify({
-        from: ENQUIRY_EMAIL_FROM ?? "Elix Pest Website <onboarding@resend.dev>",
-        to: [ENQUIRY_EMAIL_TO],
-        reply_to: email,
-        subject: `Enquiry from Elix Pest - ${name}`,
-        text: [
-          "New enquiry from Elix Pest (elixpest.com)",
-          "",
-          `Name: ${name}`,
-          `Phone: ${field("phone") || "Not given"}`,
-          `Email: ${email}`,
-          `Service or subject: ${field("subject") || "Not given"}`,
-          `Page: ${field("source_path") || "Unknown"}`,
-          "",
-          "Message:",
-          field("message") || "Not given",
-        ].join("\n"),
-      }),
-      signal: AbortSignal.timeout(8000),
+    await transport.sendMail({
+      from: { name: "Elix Pest Website", address: user },
+      to: process.env.ENQUIRY_EMAIL_TO?.trim() || user,
+      replyTo: { name, address: email },
+      subject: `Enquiry from Elix Pest - ${name}`,
+      text: [
+        "New enquiry from Elix Pest (elixpest.com)",
+        "",
+        `Name: ${name}`,
+        `Phone: ${field("phone") || "Not given"}`,
+        `Email: ${email}`,
+        `Service or subject: ${field("subject") || "Not given"}`,
+        `Page: ${field("source_path") || "Unknown"}`,
+        "",
+        "Message:",
+        field("message") || "Not given",
+      ].join("\n"),
     });
-    if (!response.ok) {
-      console.error("Enquiry email failed:", response.status, await response.text());
-      return Response.json({ sent: false }, { status: 502 });
-    }
     return Response.json({ sent: true });
   } catch (error) {
     console.error("Enquiry email failed:", error);

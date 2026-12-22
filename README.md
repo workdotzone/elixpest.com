@@ -26,10 +26,10 @@ After adding images to `public/`, run `npm run images` (the build also does this
 Enquiry forms save to the `leads` table of the existing Supabase project. To use
 another project, set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.
 
-A copy of each enquiry is emailed through Resend (`app/api/enquiry/route.ts`). Set these in
-Vercel, then redeploy: `RESEND_API_KEY` (secret) and `ENQUIRY_EMAIL_TO` (the inbox). Until
-elixpest.com is verified in Resend, that inbox must be the Resend account's own address.
-After that, `ENQUIRY_EMAIL_FROM` can be set to an elixpest.com address.
+A copy of each enquiry is emailed from the business Gmail account (`app/api/enquiry/route.ts`).
+Set these in Vercel, then redeploy: `GMAIL_USER` (the Gmail address) and `GMAIL_APP_PASSWORD`
+(a Google app password, kept secret). Emails go to the same address unless `ENQUIRY_EMAIL_TO`
+is set. Changing the Google password cancels the app password, so create a new one after that.
 
 Hosting needs a Node.js server or a Next.js host such as Vercel, because redirects
 and image resizing run on the server.
