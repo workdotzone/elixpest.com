@@ -10,13 +10,14 @@ type Status = {
 type Field = HTMLInputElement | HTMLTextAreaElement;
 const failed = "Sorry, we could not send your request. Please call +91 94246 66660.";
 
-/** Saves an enquiry to the Supabase `leads` table. Returns an error message, or null. */
+/** Saves an enquiry to Supabase, then emails a copy. Returns an error message, or null. */
 async function submitLead(formType: FormType, values: typeof emptyForm): Promise<string | null> {
   const lead = Object.fromEntries(
     Object.entries(values).map(([key, value]) => [key, value.trim()]),
   );
   if (!lead.name) return "Please enter your name.";
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lead.email)) return "Please enter a valid email address.";
+  const enquiry = { form_type: formType, ...lead, source_path: window.location.pathname };
   try {
     const response = await fetch(`${leads.url}/rest/v1/leads`, {
       method: "POST",
@@ -25,13 +26,17 @@ async function submitLead(formType: FormType, values: typeof emptyForm): Promise
         "Content-Type": "application/json",
         Prefer: "return=minimal",
       },
-      body: JSON.stringify({
-        form_type: formType,
-        ...lead,
-        source_path: window.location.pathname,
-      }),
+      body: JSON.stringify(enquiry),
     });
-    return response.ok ? null : failed;
+    if (!response.ok) return failed;
+    // The enquiry is saved, so an email problem must not show the visitor an error.
+    fetch("/api/enquiry/", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(enquiry),
+      keepalive: true,
+    }).catch(() => {});
+    return null;
   } catch {
     return failed;
   }
