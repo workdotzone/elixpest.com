@@ -1,4 +1,8 @@
-import { pageMetadata } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { pageMetadata, pageSchema } from "@/lib/seo";
+import PageFaq from "@/components/PageFaq";
+import { pageFaqs } from "@/lib/page-faqs";
+import { site } from "@/lib/site";
 import PageBanner from "@/components/PageBanner";
 import { EnquiryForm } from "@/components/Forms";
 
@@ -39,6 +43,7 @@ export const metadata = pageMetadata({
 export default function ContactPage() {
   return (
     <div>
+      <JsonLd data={pageSchema("ContactPage", "Contact Elix Pest Control", "/contact")} />
       <PageBanner
         title="Contact Us"
         crumbs={[
@@ -161,9 +166,24 @@ export default function ContactPage() {
                         href="mailto:info@elixpest.com"
                         className="text-theme-colored2 hover:underline"
                       >
-                        info[at]elixpest.com
+                        info@elixpest.com
                       </a>
                     </p>
+                  </div>
+                </li>
+                <li className="flex items-start">
+                  <i className="fa fa-clock-o text-theme-colored2 text-2xl w-9 flex-shrink-0" />
+                  <div>
+                    <h3
+                      className="text-[16px] mb-1"
+                      style={{
+                        fontFamily: "var(--font-body), sans-serif",
+                        fontWeight: 600,
+                      }}
+                    >
+                      Opening Hours
+                    </h3>
+                    <p className="text-gray-600 text-sm m-0">{site.hoursSpoken}, every day</p>
                   </div>
                 </li>
               </ul>
@@ -171,6 +191,7 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+      <PageFaq items={pageFaqs.contact} path="/contact" />
     </div>
   );
 }

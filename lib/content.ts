@@ -14,6 +14,8 @@ export type Block = {
 export type Faq = { q: string; a: string };
 export type Service = {
   slug: string;
+  /** Short direct answer shown at the top of the page. */
+  answer: Faq;
   banner: string;
   title: string;
   h1: string;
@@ -51,6 +53,9 @@ const dir = (name: string) => path.join(process.cwd(), "content", name);
 const readJson = (file: string) => JSON.parse(fs.readFileSync(file, "utf8"));
 
 export const services = serviceData as Service[];
+/** "termite-pest-control" becomes "Termite Pest Control". */
+export const serviceName = (slug: string) =>
+  slug.replace(/-/g, " ").replace(/\b\w/g, (letter) => letter.toUpperCase());
 export const getService = (slug: string) => services.find((s) => s.slug === slug);
 
 export const locations = locationList.map((l) => ({ ...l, path: `/${l.slug}` }));
@@ -59,6 +64,14 @@ export function getLocation(slug: string): Location | undefined {
   if (!locations.some((l) => l.slug === slug)) return undefined;
   return readJson(path.join(dir("locations"), `${slug}.json`));
 }
+
+/** The localities a location page covers; older pages keep them in their first list. */
+export const localities = (l: Location) =>
+  l.areas?.join(", ") ?? l.blocks.find((b) => b.type === "ul")?.items?.join("; ") ?? l.name;
+export const locationAnswer = (l: Location): Faq => ({
+  q: `Who does pest control in ${l.name}?`,
+  a: `Elix Pest Control treats homes, housing societies and businesses in ${l.name} for cockroaches, bed bugs, termites, mosquitoes, rats and other pests. The inspection is free, and we confirm the price before any work starts.`,
+});
 
 /** Blog posts, newest first. Add a JSON file to content/blog to publish one. */
 export const posts: Post[] = fs

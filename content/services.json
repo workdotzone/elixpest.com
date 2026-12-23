@@ -1,13 +1,17 @@
 [
   {
     "slug": "commercial-pest-control",
+    "answer": {
+      "q": "What does commercial pest control in Mumbai include?",
+      "a": "We inspect your premises, treat the pests found, and set up a repeat schedule for offices, restaurants, hotels, warehouses and hospitals. Visits can be planned at night or between shifts, and each one is documented for audits. Annual contracts are available."
+    },
     "banner": "/wp-content/uploads/2026/03/pest-control-commercial.webp",
     "title": "Commercial Pest Control in Mumbai",
-    "h1": "COMMERCIAL PEST CONTROL IN MUMBAI",
+    "h1": "Commercial Pest Control in Mumbai",
     "blocks": [
       {
         "type": "h2",
-        "text": "COMMERCIAL PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Commercial Pest Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -48,7 +52,7 @@
       },
       {
         "type": "h2",
-        "text": "PEST CONTROL FOR COMMERCIAL PLACES IN MUMBAI"
+        "text": "Pest Control for Commercial Places in Mumbai"
       },
       {
         "type": "img",
@@ -112,7 +116,7 @@
       },
       {
         "type": "h2",
-        "text": "BEST COMMERCIAL PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Best Commercial Pest Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -135,17 +139,39 @@
         "text": "In our commercial pest control services in Mumbai, we do the pest control for Facilities management, construction & buildings, pest control for Educational institutions (Schools, College, University), food Processing, pest control for Government, pest control for Healthcare Facilities, pest control for Hotels, pest control for Museums, pest control for Offices and Commercial places, pest control for Pharmaceutical, pest control for Retail, Restaurants and Bars pest control, pest control service for Supermarkets, Warehousing pest control, etc, at an affordable, flexible, and ON-time services across Mumbai, India."
       }
     ],
-    "description": "Commercial pest control in Mumbai for offices, restaurants, hotels, warehouses and hospitals — audit-ready documentation, night slots and annual contracts."
+    "description": "Commercial pest control in Mumbai for offices, restaurants, hotels, warehouses and hospitals — audit-ready documentation, night slots and annual contracts.",
+    "faq": [
+      {
+        "q": "How often does a business need pest control?",
+        "a": "Restaurants, hotels and food units usually need a monthly service. Offices and shops with lower risk often manage with a quarterly one. We suggest a schedule after inspecting the premises."
+      },
+      {
+        "q": "Can you work without closing our business?",
+        "a": "Yes, in most cases. We schedule visits at night, early in the morning or between shifts, and treat food areas when they are not in use."
+      },
+      {
+        "q": "Do you provide pest control records for audits?",
+        "a": "Yes. We document each visit so you can show what was treated and when. Tell us which audit you are preparing for and we will explain what we can provide."
+      },
+      {
+        "q": "How much does commercial pest control cost in Mumbai?",
+        "a": "It depends on the size and type of premises, the pests found and how often we visit. We inspect free and give you a price before any work starts."
+      }
+    ]
   },
   {
     "slug": "residential-pest-control",
+    "answer": {
+      "q": "What does residential pest control in Mumbai include?",
+      "a": "We inspect your flat, bungalow or housing society, then treat the pests found, such as cockroaches, bed bugs, termites, rats and mosquitoes. You can choose a one-time treatment or an annual plan. The inspection is free and the price is confirmed before work starts."
+    },
     "banner": "/wp-content/uploads/2026/03/residential-pest.webp",
     "title": "Residential Pest Control in Mumbai",
-    "h1": "RESIDENTIAL PEST CONTROL IN MUMBAI",
+    "h1": "Residential Pest Control in Mumbai",
     "blocks": [
       {
         "type": "h2",
-        "text": "RESIDENTIAL PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Residential Pest Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -178,7 +204,7 @@
       },
       {
         "type": "h2",
-        "text": "OUR PEST CONTROL SERVICES FOR RESIDENTIAL IN MUMBAI"
+        "text": "Our Pest Control Services for Residential in Mumbai"
       },
       {
         "type": "img",
@@ -202,7 +228,7 @@
       },
       {
         "type": "h2",
-        "text": "RESIDENTIAL PEST CONTROL IN MUMBAI WITH 100% PEST FREE"
+        "text": "Residential Pest Control in Mumbai with 100% Pest Free"
       },
       {
         "type": "p",
@@ -233,17 +259,39 @@
         "text": "Our effective pest control treatment methods are very secure for children, pregnant women, other family members, and pets, also will surely drive out any kind of pests from every corner of your house and keep them safe and pest-free environment."
       }
     ],
-    "description": "Residential pest control in Mumbai for flats, bungalows and housing societies — odourless, child and pet safe treatment with warranty."
+    "description": "Residential pest control in Mumbai for flats, bungalows and housing societies — odourless, child and pet safe treatment with warranty.",
+    "faq": [
+      {
+        "q": "How often should I get pest control done at home?",
+        "a": "For general prevention we recommend a treatment every three months. Low-risk homes may manage with one or two a year, and termites need a yearly inspection."
+      },
+      {
+        "q": "Do I need to leave the house during pest control?",
+        "a": "Not for gel or termite treatment in most cases. If a spray is used, stay out of the treated rooms for two to four hours, then open the windows to air them."
+      },
+      {
+        "q": "Is residential pest control safe for children and pets?",
+        "a": "Gel is placed inside gaps, out of reach. After a spray, keep children and pets out of the room until it is dry and aired. Tell the technician about babies, pets, pregnancy or asthma before treatment starts."
+      },
+      {
+        "q": "How much does pest control cost for a flat in Mumbai?",
+        "a": "Basic treatments usually range from Rs. 600 to Rs. 1,400. Bed bug, termite and full-home treatments are priced after a free inspection."
+      }
+    ]
   },
   {
     "slug": "cockroach-pest-control",
+    "answer": {
+      "q": "How do you get rid of cockroaches in a Mumbai kitchen?",
+      "a": "We place odourless gel bait inside cabinet joints, gaps, shafts and drain lines, where cockroaches hide. You can stay at home and use the kitchen the same day. Numbers usually drop clearly within three to five days and keep falling over two weeks."
+    },
     "banner": "/wp-content/uploads/2026/03/cockroach-control-banner.webp",
     "title": "Odourless Cockroach Control in Mumbai",
-    "h1": "COCKROACH PEST CONTROL IN MUMBAI",
+    "h1": "Cockroach Pest Control in Mumbai",
     "blocks": [
       {
         "type": "h2",
-        "text": "COCKROACH PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Cockroach Pest Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -272,7 +320,7 @@
       },
       {
         "type": "h2",
-        "text": "AFFORDABLE PEST CONTROL FOR COCKROACHES NEAR ME IN MUMBAI"
+        "text": "Affordable Pest Control for Cockroaches near Me in Mumbai"
       },
       {
         "type": "p",
@@ -342,7 +390,7 @@
       },
       {
         "type": "h2",
-        "text": "BEST COCKROACH PEST CONTROL IN MUMBAI"
+        "text": "Best Cockroach Pest Control in Mumbai"
       },
       {
         "type": "h3",
@@ -508,13 +556,17 @@
   },
   {
     "slug": "termite-pest-control",
+    "answer": {
+      "q": "How is termite treatment done in a Mumbai flat?",
+      "a": "We drill small holes where the wall meets the skirting, inject a termite chemical and seal the holes, so your tiles are not broken. The work is done room by room while you stay at home. New buildings can have the soil treated before construction."
+    },
     "banner": "/wp-content/uploads/2026/03/termite-pest-banner.webp",
-    "title": "Termite Treatment, No Tile Damage",
-    "h1": "TERMITE PEST CONTROL IN MUMBAI",
+    "title": "Termite Treatment in Mumbai, No Tile Damage",
+    "h1": "Termite Pest Control in Mumbai",
     "blocks": [
       {
         "type": "h2",
-        "text": "TERMITE PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Termite Pest Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -559,7 +611,7 @@
       },
       {
         "type": "h2",
-        "text": "AFFORDABLE TERMITE PEST CONTROL IN MUMBAI"
+        "text": "Affordable Termite Pest Control in Mumbai"
       },
       {
         "type": "p",
@@ -627,7 +679,7 @@
       },
       {
         "type": "h2",
-        "text": "REPUTED TERMITE PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Reputed Termite Pest Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -794,13 +846,17 @@
   },
   {
     "slug": "mosquito-pest-control",
+    "answer": {
+      "q": "How do you control mosquitoes in a housing society?",
+      "a": "We treat tanks, drains and standing water with larvicide to stop breeding, then fog the compound to kill adult mosquitoes. Both steps are needed, because fogging alone lasts only days. Most societies repeat the treatment monthly in the monsoon and quarterly otherwise."
+    },
     "banner": "/wp-content/uploads/2026/03/mosquito-control-banner.webp",
     "title": "Mosquito Control for Mumbai Societies",
-    "h1": "MOSQUITO PEST CONTROL IN MUMBAI",
+    "h1": "Mosquito Pest Control in Mumbai",
     "blocks": [
       {
         "type": "h2",
-        "text": "MOSQUITO PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Mosquito Pest Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -829,7 +885,7 @@
       },
       {
         "type": "h2",
-        "text": "AFFORDABLE MOSQUITO PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Affordable Mosquito Pest Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -906,7 +962,7 @@
       },
       {
         "type": "h2",
-        "text": "BEST PEST CONTROL FOR MOSQUITOES IN MUMBAI"
+        "text": "Best Pest Control for Mosquitoes in Mumbai"
       },
       {
         "type": "p",
@@ -1069,13 +1125,17 @@
   },
   {
     "slug": "fly-pest-control",
+    "answer": {
+      "q": "How do you get rid of flies in a kitchen or restaurant?",
+      "a": "We find where the flies breed, treat drains, bins and waste areas, and fit light traps where needed. Adult flies usually drop sharply within a day. Lasting control depends on removing the breeding source, so we show you what to keep clean."
+    },
     "banner": "/wp-content/uploads/2026/03/fly-pest-control-banner.webp",
     "title": "Fly Control in Mumbai — Kitchens & Cafés",
-    "h1": "FLY PEST CONTROL IN MUMBAI",
+    "h1": "Fly Pest Control in Mumbai",
     "blocks": [
       {
         "type": "h2",
-        "text": "FLY PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Fly Pest Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -1108,7 +1168,7 @@
       },
       {
         "type": "h2",
-        "text": "AFFORDABLE FLY PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Affordable Fly Pest Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -1156,7 +1216,7 @@
       },
       {
         "type": "h2",
-        "text": "TRUSTED FLY PEST CONTROL IN MUMBAI"
+        "text": "Trusted Fly Pest Control in Mumbai"
       },
       {
         "type": "p",
@@ -1246,7 +1306,7 @@
       },
       {
         "type": "h2",
-        "text": "BEST COMMERCIAL PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Best Commercial Pest Control Services in Mumbai"
       },
       {
         "type": "h3",
@@ -1427,13 +1487,17 @@
   },
   {
     "slug": "bed-bugs-pest-control",
+    "answer": {
+      "q": "How many visits does bed bug treatment need?",
+      "a": "Bed bug treatment takes two visits, about two weeks apart. The first treats mattresses, bed frames, sofas and cracks. The second catches bugs that hatch from eggs left behind. You usually do not have to throw away your mattress."
+    },
     "banner": "/wp-content/uploads/2026/03/bedbug-pest-control-1.webp",
     "title": "Bed Bug Treatment in Mumbai, 2 Visits",
-    "h1": "BED BUGS PEST CONTROL IN MUMBAI",
+    "h1": "Bed Bugs Pest Control in Mumbai",
     "blocks": [
       {
         "type": "h2",
-        "text": "BED BUGS PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Bed Bugs Pest Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -1466,7 +1530,7 @@
       },
       {
         "type": "h2",
-        "text": "AFFORDABLE BED BUGS PEST CONTROL IN MUMBAI"
+        "text": "Affordable Bed Bugs Pest Control in Mumbai"
       },
       {
         "type": "p",
@@ -1526,7 +1590,7 @@
       },
       {
         "type": "h2",
-        "text": "BEST BED BUGS PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Best Bed Bugs Pest Control Services in Mumbai"
       },
       {
         "type": "h3",
@@ -1688,13 +1752,17 @@
   },
   {
     "slug": "wood-borer-pest-control",
+    "answer": {
+      "q": "How do you treat wood borer in furniture?",
+      "a": "We inject the treatment into the borer holes and treat the unpolished surfaces around them, so fitted wardrobes, door frames and panelling can stay in place. You will know it has worked when fresh wood powder stops appearing."
+    },
     "banner": "/wp-content/uploads/2026/03/wood-bore-pest-banner.webp",
     "title": "Wood Borer Treatment in Mumbai",
-    "h1": "WOOD BORER PEST CONTROL IN MUMBAI",
+    "h1": "Wood Borer Pest Control in Mumbai",
     "blocks": [
       {
         "type": "h2",
-        "text": "WOOD BORER PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Wood Borer Pest Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -1731,7 +1799,7 @@
       },
       {
         "type": "h2",
-        "text": "AFFORDABLE WOOD BORER PEST CONTROL IN MUMBAI"
+        "text": "Affordable Wood Borer Pest Control in Mumbai"
       },
       {
         "type": "p",
@@ -1772,7 +1840,7 @@
       },
       {
         "type": "h2",
-        "text": "BEST WOOD BORER PEST CONTROL IN MUMBAI"
+        "text": "Best Wood Borer Pest Control in Mumbai"
       },
       {
         "type": "h3",
@@ -1853,7 +1921,7 @@
       },
       {
         "type": "h2",
-        "text": "REPUTED WOOD BORER PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Reputed Wood Borer Pest Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -2020,13 +2088,17 @@
   },
   {
     "slug": "lizard-pest-control",
+    "answer": {
+      "q": "How do you keep lizards out of a Mumbai flat?",
+      "a": "We reduce the insects lizards feed on, then apply a repellent to window grills, ducts, shafts and kitchen edges. Treatment takes 30 to 45 minutes and you do not need to leave the flat. It typically lasts three to four months."
+    },
     "banner": "/wp-content/uploads/2026/03/lizard-pest-control-banner.webp",
     "title": "Lizard Control for Mumbai Homes",
-    "h1": "LIZARD PEST CONTROL IN MUMBAI",
+    "h1": "Lizard Pest Control in Mumbai",
     "blocks": [
       {
         "type": "h2",
-        "text": "LIZARD PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Lizard Pest Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -2067,7 +2139,7 @@
       },
       {
         "type": "h2",
-        "text": "AFFORDABLE LIZARD PEST CONTROL IN MUMBAI"
+        "text": "Affordable Lizard Pest Control in Mumbai"
       },
       {
         "type": "p",
@@ -2319,13 +2391,17 @@
   },
   {
     "slug": "spider-pest-control",
+    "answer": {
+      "q": "How do you get rid of spiders at home?",
+      "a": "We remove the webs, then apply a residual treatment to lofts, balconies, ducts and storerooms where spiders settle. We also treat the insects they feed on, because spiders return when food is available. Keeping corners and storage areas clear helps prevent new webs."
+    },
     "banner": "/wp-content/uploads/2026/03/spider-pest-banner.webp",
     "title": "Spider Pest Control in Mumbai",
-    "h1": "SPIDER PEST CONTROL IN MUMBAI",
+    "h1": "Spider Pest Control in Mumbai",
     "blocks": [
       {
         "type": "h2",
-        "text": "SPIDER PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Spider Pest Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -2362,7 +2438,7 @@
       },
       {
         "type": "h2",
-        "text": "AFFORDABLE SPIDER PEST CONTROL IN MUMBAI"
+        "text": "Affordable Spider Pest Control in Mumbai"
       },
       {
         "type": "p",
@@ -2425,7 +2501,7 @@
       },
       {
         "type": "h2",
-        "text": "TRUSTED SPIDER CONTROL SERVICES IN MUMBAI"
+        "text": "Trusted Spider Control Services in Mumbai"
       },
       {
         "type": "p",
@@ -2465,17 +2541,39 @@
         ]
       }
     ],
-    "description": "Spider control in Mumbai — web removal and residual treatment for lofts, balconies, ducts and storerooms, safe for homes and offices."
+    "description": "Spider control in Mumbai — web removal and residual treatment for lofts, balconies, ducts and storerooms, safe for homes and offices.",
+    "faq": [
+      {
+        "q": "Are house spiders in Mumbai dangerous?",
+        "a": "Most house spiders in India are harmless to people, although a bite can hurt or itch. See a doctor if a bite swells badly, or if you feel unwell after it."
+      },
+      {
+        "q": "Why do spiders keep coming back to my home?",
+        "a": "Spiders stay where they find insects to eat and quiet corners to build webs. Treating the insects, sealing gaps and clearing stored clutter stops most of them returning."
+      },
+      {
+        "q": "How can I prevent spider webs?",
+        "a": "Clean corners, lofts and balconies every week, keep outdoor lights off when not needed, and close gaps around windows and pipes. Remove webs as soon as you see them."
+      },
+      {
+        "q": "How much does spider control cost in Mumbai?",
+        "a": "It depends on the size of the property and how many areas need treating. We inspect free and confirm the price before starting."
+      }
+    ]
   },
   {
     "slug": "rodent-pest-control",
+    "answer": {
+      "q": "How do you get rid of rats in a home or shop?",
+      "a": "We trap rats indoors, use locked bait stations and burrow treatment outdoors, and show you which gaps to seal. A home usually needs one main visit and one or two checks. Shops, restaurants and societies do better with a monthly service."
+    },
     "banner": "/wp-content/uploads/2026/03/pest-control-commercial.webp",
     "title": "Rat & Rodent Control in Mumbai",
-    "h1": "RODENT PEST CONTROL IN MUMBAI",
+    "h1": "Rodent Pest Control in Mumbai",
     "blocks": [
       {
         "type": "h2",
-        "text": "RODENT PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Rodent Pest Control Services in Mumbai"
       },
       {
         "type": "img",
@@ -2504,7 +2602,7 @@
       },
       {
         "type": "h2",
-        "text": "AFFORDABE RODENT PEST CONTROL IN MUMBAI NEAR ME"
+        "text": "Affordabe Rodent Pest Control in Mumbai near Me"
       },
       {
         "type": "p",
@@ -2600,7 +2698,7 @@
       },
       {
         "type": "h2",
-        "text": "BEST RODENT PEST CONTROL SERVICES IN MUMBAI"
+        "text": "Best Rodent Pest Control Services in Mumbai"
       },
       {
         "type": "p",

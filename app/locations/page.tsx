@@ -1,4 +1,7 @@
-import { pageMetadata } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import PageFaq from "@/components/PageFaq";
+import { pageFaqs } from "@/lib/page-faqs";
+import { breadcrumbSchema, pageMetadata, pageSchema } from "@/lib/seo";
 import Link from "next/link";
 import { locations } from "@/lib/content";
 
@@ -6,15 +9,26 @@ const perColumn = Math.ceil(locations.length / 4);
 const columns = [0, 1, 2, 3].map((i) => locations.slice(i * perColumn, (i + 1) * perColumn));
 
 export const metadata = pageMetadata({
-  title: "Pest Control Locations in Mumbai & Thane",
+  title: "Pest Control Areas in Mumbai & Thane",
   description:
-    "Find Elix Pest Control services near you across Mumbai, Thane, Navi Mumbai, Pune and surrounding suburbs.",
+    `Find pest control near you: choose from ${locations.length} areas we serve across Mumbai, Thane, Navi Mumbai and Pune, with a free inspection.`,
   path: "/locations",
 });
 
 export default function LocationsPage() {
   return (
     <div>
+      <JsonLd
+        data={[
+          pageSchema(
+            "CollectionPage",
+            "Pest control locations",
+            "/locations",
+            locations.map((l) => ({ name: `Pest control in ${l.name}`, path: l.path })),
+          ),
+          breadcrumbSchema([{ label: "Home", to: "/" }, { label: "Locations" }]),
+        ]}
+      />
       <section
         className="relative py-16 md:py-28 bg-cover bg-center"
         style={{
@@ -74,6 +88,7 @@ export default function LocationsPage() {
           </div>
         </div>
       </section>
+      <PageFaq items={pageFaqs.locations} path="/locations" />
       <section className="bg-theme-colored2">
         <div className="container mx-auto px-4 py-5">
           <div className="flex flex-wrap items-center justify-between">

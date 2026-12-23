@@ -9,17 +9,22 @@ import JsonLd from "@/components/JsonLd";
 import LinkCloud from "@/components/LinkCloud";
 import OtherServices from "@/components/OtherServices";
 import PageBanner from "@/components/PageBanner";
+import QuickAnswer from "@/components/QuickAnswer";
 import Stats from "@/components/Stats";
 import {
   faqBlocks,
   getLocation,
   getService,
+  localities,
+  locationAnswer,
   locationName,
   locations,
+  serviceName,
   services,
   unlistedFaqs,
 } from "@/lib/content";
 import { locationSchema, pageMetadata, serviceSchema } from "@/lib/seo";
+import { site } from "@/lib/site";
 
 /** Serves every service page and every location page. */
 type Props = { params: Promise<{ slug: string }> };
@@ -29,9 +34,6 @@ const locationBanner = "/wp-content/uploads/2026/03/pest-control-banner.webp";
 export const dynamicParams = false;
 export const generateStaticParams = () => [...services, ...locations].map(({ slug }) => ({ slug }));
 
-const serviceName = (slug: string) =>
-  slug.replace(/-/g, " ").replace(/\b\w/g, (letter) => letter.toUpperCase());
-
 function load(slug: string) {
   const service = getService(slug);
   if (service) {
@@ -40,6 +42,12 @@ function load(slug: string) {
       page: service,
       banner: service.banner,
       crumb: name,
+      parent: { label: "Services", to: "/services" },
+      answer: service.answer,
+      facts: [
+        { label: "Areas", value: site.cities.join(", ") },
+        { label: "Inspection", value: "Free, with the price confirmed before work starts" },
+      ],
       schema: serviceSchema(service, name),
       nearby: [],
     };
@@ -50,6 +58,9 @@ function load(slug: string) {
       page: location,
       banner: locationBanner,
       crumb: `Pest Control Services ${location.name}`,
+      parent: { label: "Locations", to: "/locations" },
+      answer: locationAnswer(location),
+      facts: [{ label: "Areas we visit", value: localities(location) }],
       schema: locationSchema(location),
       nearby: location.nearby,
     };
@@ -70,7 +81,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ServiceOrLocationPage({ params }: Props) {
   const { slug } = await params;
-  const { page, banner, crumb, schema, nearby } = load(slug);
+  const { page, banner, crumb, parent, answer, facts, schema, nearby } = load(slug);
   return (
     <div>
       <JsonLd data={schema} />
@@ -80,7 +91,7 @@ export default async function ServiceOrLocationPage({ params }: Props) {
         image={banner}
         crumbs={[
           { label: "Home", to: "/" },
-          { label: "Services", to: "/services" },
+          parent,
           { label: crumb },
         ]}
       />
@@ -89,6 +100,7 @@ export default async function ServiceOrLocationPage({ params }: Props) {
         <div className="container mx-auto px-4">
           <div className="flex flex-wrap -mx-4">
             <div className="w-full lg:w-2/3 px-4 mb-10 lg:mb-0">
+              <QuickAnswer answer={answer} facts={facts} />
               <ContentBlocks
                 blocks={[...page.blocks, ...faqBlocks(unlistedFaqs(page.faq, page.blocks))]}
               />

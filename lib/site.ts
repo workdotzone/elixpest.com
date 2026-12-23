@@ -2,6 +2,9 @@
 export const site = {
   url: "https://elixpest.com",
   name: "Elix Pest Control",
+  alternateNames: ["Elix Pest", "Elixpest"],
+  /** Date of the last site-wide content change; used in the sitemap. Update it when pages change. */
+  updated: "2026-12-23",
   telephone: "+91-9424666660",
   phoneDisplay: "+91 94246 66660",
   email: "info@elixpest.com",
@@ -13,6 +16,7 @@ export const site = {
   opens: "08:00",
   closes: "22:00",
   hoursDisplay: "8.00 am - 10.00 pm",
+  hoursSpoken: "8 am to 10 pm",
   priceRange: "₹600 - ₹6,999",
   logo: "/elixpest-logo.png",
   ogImage: "/wp-content/themes/elixpest/images/pest-control/banner/commercial-pest-control.jpg",

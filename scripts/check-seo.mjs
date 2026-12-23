@@ -97,10 +97,33 @@ await pool(
     if (res.status !== 308 || target !== `${to}/`) fail(from, `${res.status} to ${target}, expected ${to}/`);
   },
 );
+// Old PHP addresses must reach the live page in one step.
+const legacyPhp = urls
+  .filter((url) => !url.startsWith("/blog/") || url === "/blog/")
+  .map((url) => [url === "/" ? "/index.php" : `${url.slice(0, -1)}.php`, url]);
+const oldPages = [
+  ["/pest-control-services-worli.php", "/pest-control-service-worli/"],
+  ["/termite-pest-control-airoli/", "/pest-control-services-airoli/"],
+  ["/herbal-pest-control-byculla/", "/pest-control-service-byculla/"],
+  ["/pest-control-services-in-naigaon/", "/pest-control-services-naigaon/"],
+  ["/author/admin/", "/blog/"],
+  ["/blog/2024/12/page/2/", "/blog/"],
+  ["/2026/02/", "/blog/"],
+  ["/wp-sitemap.xml", "/sitemap.xml"],
+];
+await pool([...legacyPhp, ...oldPages], async ([from, to]) => {
+  const res = await get(from);
+  const target = (res.headers.get("location") ?? "").replace(base, "");
+  if (res.status !== 308 || target !== to) fail(from, `${res.status} to ${target}, expected ${to}`);
+});
+for (const file of ["/llms.txt", "/robots.txt"]) {
+  const { status } = await get(file);
+  if (status !== 200) fail(file, `status ${status}`);
+}
 const missing = await get("/this-page-does-not-exist/");
 if (missing.status !== 404) fail("missing page", `status ${missing.status}`);
 
-console.log(`${urls.length} pages, ${links.size} internal links, ${images.size} images, ${Object.keys(redirects).length} redirects`);
+console.log(`${urls.length} pages, ${links.size} internal links, ${images.size} images, ${Object.keys(redirects).length + legacyPhp.length + oldPages.length} redirects`);
 console.log("Structured data:", schemaTypes);
 console.log(problems.length ? `${problems.length} problems\n${problems.slice(0, 60).join("\n")}` : "No problems found");
 process.exit(problems.length ? 1 : 0);

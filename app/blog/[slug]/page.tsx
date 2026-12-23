@@ -58,7 +58,7 @@ export default async function PostPage({ params }: Props) {
             to: "/blog",
           },
           {
-            label: post.category,
+            label: post.title,
           },
         ]}
       />

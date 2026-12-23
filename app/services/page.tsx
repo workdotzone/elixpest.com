@@ -1,4 +1,7 @@
-import { pageMetadata } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import PageFaq from "@/components/PageFaq";
+import { pageFaqs } from "@/lib/page-faqs";
+import { pageMetadata, pageSchema } from "@/lib/seo";
 import Link from "next/link";
 import Img from "@/components/Img";
 import PageBanner from "@/components/PageBanner";
@@ -101,6 +104,7 @@ export const metadata = pageMetadata({
 export default function ServicesPage() {
   return (
     <div>
+      <JsonLd data={pageSchema("CollectionPage", "Pest control services", "/services", services)} />
       <PageBanner
         title="Our Pest Services"
         image={`/wp-content/themes/elixpest/images/bg/our-pest-services.jpg`}
@@ -167,6 +171,7 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
+      <PageFaq items={pageFaqs.services} path="/services" />
       <CtaStrip text="100% Secure, Safety and Eco-Friendly Pest Control Service" />
     </div>
   );

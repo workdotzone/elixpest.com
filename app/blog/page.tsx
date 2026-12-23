@@ -1,5 +1,6 @@
 import { formatDate, posts } from "@/lib/content";
-import { pageMetadata } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { pageMetadata, pageSchema } from "@/lib/seo";
 import Link from "next/link";
 import Img from "@/components/Img";
 import PageBanner from "@/components/PageBanner";
@@ -7,13 +8,21 @@ import PageBanner from "@/components/PageBanner";
 export const metadata = pageMetadata({
   title: "Pest Control Blog – Tips & Guides",
   description:
-    "Pest control tips, prevention guides and seasonal advice from the Elix Pest Control team in Mumbai.",
+    "Pest control guides for Mumbai homes and businesses: treatment costs, safety for babies and pets, termite signs, monsoon pests and prevention tips.",
   path: "/blog",
 });
 
 export default function BlogPage() {
   return (
     <div>
+      <JsonLd
+        data={pageSchema(
+          "CollectionPage",
+          "Pest control blog",
+          "/blog",
+          posts.map((p) => ({ name: p.title, path: `/blog/${p.slug}` })),
+        )}
+      />
       <PageBanner
         title="Our Blog"
         crumbs={[

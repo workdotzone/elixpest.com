@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { serviceName, services } from "./content";
 import type { Faq, Location, Post, Service } from "./content";
 import { site } from "./site";
 
@@ -23,7 +24,12 @@ export function pageMetadata({
   absoluteTitle,
   article,
 }: PageMeta): Metadata {
-  const fullTitle = absoluteTitle ? title : `${title} – ${site.name}`;
+  // Google cuts titles at roughly 60 characters, so use the longest brand that fits.
+  const fullTitle = absoluteTitle
+    ? title
+    : ([site.name, site.alternateNames[0]]
+        .map((brand) => `${title} – ${brand}`)
+        .find((t) => t.length <= 60) ?? title);
   const url = pageUrl(path);
   const shared = {
     title: fullTitle,
@@ -58,6 +64,14 @@ export function pageMetadata({
 const organizationId = `${site.url}/#organization`;
 const businessId = `${site.url}/#business`;
 const cities = site.cities.map((name) => ({ "@type": "City", name }));
+const address = {
+  "@type": "PostalAddress",
+  streetAddress: site.streetAddress,
+  addressLocality: site.addressLocality,
+  addressRegion: site.addressRegion,
+  postalCode: site.postalCode,
+  addressCountry: site.addressCountry,
+};
 
 export const siteSchema = {
   "@context": "https://schema.org",
@@ -66,6 +80,8 @@ export const siteSchema = {
       "@type": "Organization",
       "@id": organizationId,
       name: site.name,
+      alternateName: site.alternateNames,
+      address,
       url: `${site.url}/`,
       logo: absolute(site.logo),
       email: site.email,
@@ -82,6 +98,7 @@ export const siteSchema = {
       "@type": "HomeAndConstructionBusiness",
       "@id": businessId,
       name: site.name,
+      alternateName: site.alternateNames,
       url: `${site.url}/`,
       image: absolute(site.logo),
       logo: absolute(site.logo),
@@ -89,14 +106,8 @@ export const siteSchema = {
       email: site.email,
       priceRange: site.priceRange,
       parentOrganization: { "@id": organizationId },
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: site.streetAddress,
-        addressLocality: site.addressLocality,
-        addressRegion: site.addressRegion,
-        postalCode: site.postalCode,
-        addressCountry: site.addressCountry,
-      },
+      address,
+      sameAs: site.sameAs,
       areaServed: cities,
       openingHoursSpecification: {
         "@type": "OpeningHoursSpecification",
@@ -104,17 +115,55 @@ export const siteSchema = {
         opens: site.opens,
         closes: site.closes,
       },
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Pest control services",
+        itemListElement: services.map((s) => ({
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", "@id": `${pageUrl(`/${s.slug}`)}#service`, name: serviceName(s.slug) },
+        })),
+      },
     },
     {
       "@type": "WebSite",
       "@id": `${site.url}/#website`,
       name: site.name,
+      alternateName: site.alternateNames,
       url: `${site.url}/`,
       inLanguage: "en-IN",
       publisher: { "@id": organizationId },
     },
   ],
 };
+
+/** Describes a fixed page and, for listing pages, what it lists. */
+export const pageSchema = (
+  type: "AboutPage" | "ContactPage" | "CollectionPage",
+  name: string,
+  path: string,
+  items?: { name: string; path: string }[],
+) => ({
+  "@context": "https://schema.org",
+  "@type": type,
+  "@id": `${pageUrl(path)}#page`,
+  name,
+  url: pageUrl(path),
+  inLanguage: "en-IN",
+  isPartOf: { "@id": `${site.url}/#website` },
+  about: { "@id": businessId },
+  ...(items && {
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: items.length,
+      itemListElement: items.map((item, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: item.name,
+        url: pageUrl(item.path),
+      })),
+    },
+  }),
+});
 
 export const faqSchema = (faq: Faq[], url: string) => ({
   "@context": "https://schema.org",

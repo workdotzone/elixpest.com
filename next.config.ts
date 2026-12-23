@@ -1,28 +1,11 @@
 import type { NextConfig } from "next";
-import legacyRedirects from "./content/redirects.json";
-
-const withSlash = (path: string) => (path.endsWith("/") ? path : `${path}/`);
-
-// Old URLs are matched with a trailing slash; Next.js adds a missing one first.
-const permanent = (source: string, destination: string) => ({
-  source: withSlash(source),
-  destination: withSlash(destination),
-  permanent: true,
-});
+import { redirects } from "./lib/redirects";
 
 const nextConfig: NextConfig = {
   trailingSlash: true,
   poweredByHeader: false,
   images: { minimumCacheTTL: 2678400 },
-  async redirects() {
-    return [
-      ...Object.entries(legacyRedirects).map(([from, to]) => permanent(from, to)),
-      // Remaining WordPress archive URLs
-      ...["category", "tag", "page", "author"].map((t) =>
-        permanent(`/blog/${t}/:path*`, "/blog"),
-      ),
-    ];
-  },
+  redirects: async () => redirects,
   async headers() {
     return [
       {

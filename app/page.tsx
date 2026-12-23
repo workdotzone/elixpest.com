@@ -1,7 +1,8 @@
-import { stats } from "@/lib/site";
+import { site, stats } from "@/lib/site";
 import FaqAccordion from "@/components/FaqAccordion";
 import HeroSlider from "@/components/HeroSlider";
-import { pageMetadata } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { faqSchema, pageMetadata, pageUrl } from "@/lib/seo";
 import Link from "next/link";
 import Img from "@/components/Img";
 import CtaStripDark from "@/components/CtaStripDark";
@@ -37,13 +38,13 @@ const pests = [
     id: "spider",
     title: "Spider Control",
     img: "spider-pest-control.jpg",
-    desc: "Spider is a very dangerous pest. A spider bite can lead to death. If you feel annoyed due to the abundance of spiders at your home or office, contact us. Elix Pest will help you to get rid of them at the most reasonable price.",
+    desc: "Spiders leave webs across rooms and storage areas. A bite can be painful and may need medical attention. If you feel annoyed due to the abundance of spiders at your home or office, contact us. Elix Pest will help you to get rid of them at the most reasonable price.",
   },
   {
     id: "fly",
     title: "Fly Control",
     img: "house-fly-pest-control.jpg",
-    desc: "Flies seem non-harmful but are the dirtiest of insects. A fly carries the germs of cholera, typhoid, salmonella, dysentery, etc. It is a direct death threat to kids and older people.",
+    desc: "Flies seem non-harmful but are the dirtiest of insects. A fly carries the germs of cholera, typhoid, salmonella, dysentery, etc. Children and older people are most at risk.",
   },
   {
     id: "lizard",
@@ -107,25 +108,29 @@ const clients = [
 
 const faqs = [
   {
-    q: "Q. How much does it cost for pest control services?",
-    a: "The average cost for Pest Control services ranges from. Rs. 600 to Rs. 1,400. Hiring a professional to control pests, you will likely spend between Rs. 600 to Rs. 1,400 depending upon services that you need. The price of pest control can be changed depends on the various pests, a period of time (one-time, yearly or more), and so on.",
+    q: "Which is a good pest control company near me in Mumbai?",
+    a: `Elix Pest Control is based in Andheri East and treats homes, housing societies and businesses across ${site.cities.slice(0, -1).join(", ")} and ${site.cities.at(-1)}. Call ${site.phoneDisplay} between ${site.hoursSpoken}, any day, for a free inspection.`,
   },
   {
-    q: "Q. What chemicals do they use for pest control?",
-    a: "We use government-approved, eco-friendly chemicals and gel-based treatments that are completely safe for humans, children, and pets. Our technicians are trained to apply these chemicals in a way that is effective yet safe.",
+    q: "How much does it cost for pest control services?",
+    a: "Basic pest control in Mumbai usually costs between Rs. 600 and Rs. 1,400. The price depends on the pest, the size of the property, how heavy the infestation is, and whether you choose a one-time or yearly plan. We inspect free and confirm the price first.",
   },
   {
-    q: "Q. How often should I get pest control done?",
+    q: "What chemicals do they use for pest control?",
+    a: "We use government-approved, eco-friendly chemicals and gel-based treatments that are safe for people and pets when applied as directed. Our technicians are trained to apply these chemicals in a way that is effective yet safe.",
+  },
+  {
+    q: "How often should I get pest control done?",
     a: "For general pest prevention, we recommend quarterly treatments. However, if you have a severe infestation, monthly treatments may be needed initially. For specific pests like termites, annual inspections are recommended.",
   },
   {
-    q: "Q. Is the pest control treatment safe for my family and pets?",
+    q: "Is the pest control treatment safe for my family and pets?",
     a: "Yes, all our treatments use government-approved chemicals that are safe for your family and pets when applied correctly by our trained technicians. We'll advise you on any necessary precautions to take during and after the treatment.",
   },
 ];
 
 export const metadata = pageMetadata({
-  title: "Pest Control Services in Mumbai | Free Inspection – Elix Pest Control",
+  title: "Pest Control Services in Mumbai – Elix Pest Control",
   absoluteTitle: true,
   description:
     "Pest control near you in Mumbai — cockroach, bed bug, termite, mosquito and rodent treatment for homes, societies and offices. Book a free inspection.",
@@ -135,6 +140,7 @@ export const metadata = pageMetadata({
 export default function HomePage() {
   return (
     <div>
+      <JsonLd data={faqSchema(faqs, pageUrl("/"))} />
       <HeroSlider />
       <section className="bg-gray-100 py-0">
         <div className="container mx-auto px-4">

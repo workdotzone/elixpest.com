@@ -1,4 +1,7 @@
 import { pageMetadata } from "@/lib/seo";
+import PageFaq from "@/components/PageFaq";
+import { pageFaqs } from "@/lib/page-faqs";
+import { site } from "@/lib/site";
 import PageBanner from "@/components/PageBanner";
 import { EnquiryForm } from "@/components/Forms";
 
@@ -166,11 +169,27 @@ export default function BookNowPage() {
                     </p>
                   </div>
                 </li>
+                <li className="flex items-start">
+                  <i className="fa fa-clock-o text-theme-colored2 text-2xl w-9 flex-shrink-0" />
+                  <div>
+                    <h3
+                      className="text-[16px] mb-1"
+                      style={{
+                        fontFamily: "var(--font-body), sans-serif",
+                        fontWeight: 600,
+                      }}
+                    >
+                      Opening Hours
+                    </h3>
+                    <p className="text-gray-600 text-sm m-0">{site.hoursSpoken}, every day</p>
+                  </div>
+                </li>
               </ul>
             </div>
           </div>
         </div>
       </section>
+      <PageFaq items={pageFaqs.booknow} path="/booknow" />
     </div>
   );
 }

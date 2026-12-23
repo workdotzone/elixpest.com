@@ -1,5 +1,6 @@
 import { stats } from "@/lib/site";
-import { pageMetadata } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { pageMetadata, pageSchema } from "@/lib/seo";
 import ReasonsAccordion from "@/components/ReasonsAccordion";
 import Link from "next/link";
 import Img from "@/components/Img";
@@ -17,6 +18,7 @@ export const metadata = pageMetadata({
 export default function AboutPage() {
   return (
     <div>
+      <JsonLd data={pageSchema("AboutPage", "About Elix Pest Control", "/about-us")} />
       <PageBanner
         title="Pest Control Services Company"
         crumbs={[

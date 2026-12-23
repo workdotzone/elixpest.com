@@ -15,7 +15,7 @@ function LinkColumn({
 }) {
   return (
     <div className="w-full sm:w-1/2 md:w-1/3 px-4 mb-10">
-      <h3
+      <h2
         className="text-[20px] mb-4 text-[#333]"
         style={{
           fontFamily: "var(--font-slab), serif",
@@ -23,7 +23,7 @@ function LinkColumn({
         }}
       >
         {title}
-      </h3>
+      </h2>
       <ul className="text-sm">
         {items.map((item) => (
           <li key={item.path + item.name} className="mb-2">
@@ -132,7 +132,7 @@ const services = [
     },
   ];
 export const metadata = pageMetadata({
-  title: "Sitemap",
+  title: "Sitemap – All Pest Control Pages",
   description:
     "Browse every Elix Pest Control page — services, pest treatments and all pest control locations across Mumbai, Thane, Navi Mumbai and Pune.",
   path: "/sitemap",
