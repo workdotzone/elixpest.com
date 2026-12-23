@@ -1,0 +1,176 @@
+{
+  "slug": "pest-control-services-powai",
+  "name": "Powai",
+  "title": "Pest Control Services in Powai",
+  "h1": "Pest Control Services in Powai",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pest Control in Powai and Chandivali"
+    },
+    {
+      "type": "p",
+      "text": "Powai mixes tall housing complexes with offices, hostels and a busy restaurant belt, all close to a lake and wooded hills. Each of these brings a different pest problem."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/uploads/2026/03/pest-control-services.webp",
+      "alt": "Pest control technicians in Powai"
+    },
+    {
+      "type": "p",
+      "text": "Mosquitoes and lizards are common near the green edges, while cockroaches in the towers usually travel through shared ducts and garbage chutes."
+    },
+    {
+      "type": "h3",
+      "text": "Areas We Cover in Powai"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Hiranandani Gardens",
+        "Chandivali",
+        "IIT Bombay side",
+        "Powai Lake road",
+        "Raheja Vihar",
+        "Saki Vihar Road"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "High-rise flats and gated societies"
+    },
+    {
+      "type": "p",
+      "text": "In towers, treating one kitchen helps for a while, but cockroaches return through the shaft if the floors above and below are active. We suggest treating the duct line along with the flats."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/flats-pest-control.jpg",
+      "alt": "Pest control for flats in Powai"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/housing-society-pest.jpg",
+      "alt": "Pest control for housing societies in Powai"
+    },
+    {
+      "type": "h3",
+      "text": "Book Your Time Now!"
+    },
+    {
+      "type": "h3",
+      "text": "Offices, hostels and restaurants"
+    },
+    {
+      "type": "p",
+      "text": "Office pantries and hostel rooms need regular checks, because food and bedding change hands every day. Restaurants usually need a monthly schedule with written records."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/it-sector.jpg",
+      "alt": "Pest control for offices in Powai"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/restaurant-pest.jpg",
+      "alt": "Pest control for restaurants in Powai"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/schools-private-institutions.jpg",
+      "alt": "Pest control for schools and institutions in Powai"
+    },
+    {
+      "type": "h2",
+      "text": "Common Pests in Powai"
+    },
+    {
+      "type": "h3",
+      "text": "Mosquito Control in Powai"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/mosquito-pest-control.jpg",
+      "alt": "Mosquito control in Powai"
+    },
+    {
+      "type": "p",
+      "text": "The lake edge and garden areas stay damp. Check podium planters, fountains and basement sumps every week. Read more about our mosquito treatment.",
+      "links": [
+        {
+          "text": "mosquito treatment",
+          "to": "/mosquito-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Cockroach Control in Powai"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/pest-control-for-cockroach.jpg",
+      "alt": "Cockroach control in Powai"
+    },
+    {
+      "type": "p",
+      "text": "Gel inside cabinet joints and duct doors works better than spraying an open kitchen floor. Read more about our cockroach treatment.",
+      "links": [
+        {
+          "text": "cockroach treatment",
+          "to": "/cockroach-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Bed Bug Control in Powai"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/bedbug-pest-control.jpg",
+      "alt": "Bed Bug control in Powai"
+    },
+    {
+      "type": "p",
+      "text": "Shared flats and hostels see them most, because mattresses and luggage move often. Read more about our bed bug treatment.",
+      "links": [
+        {
+          "text": "bed bug treatment",
+          "to": "/bed-bugs-pest-control"
+        }
+      ]
+    }
+  ],
+  "description": "Pest control in Powai and Chandivali for high-rise flats, IT offices and restaurants: cockroach, mosquito, termite and bed bug treatment.",
+  "faq": [
+    {
+      "q": "Do you cover Chandivali as well as Powai?",
+      "a": "Yes. We visit Chandivali, Saki Vihar Road and Raheja Vihar along with Hiranandani Gardens and the lake side."
+    },
+    {
+      "q": "Why do cockroaches reach a flat on a high floor?",
+      "a": "They climb through kitchen shafts, garbage chutes and pipe ducts. Height does not stop them, so the duct needs treating too."
+    },
+    {
+      "q": "Can you treat an office after working hours?",
+      "a": "Yes. Our visits run until 10 pm, and other timings can be discussed when you book."
+    }
+  ],
+  "city": "Powai",
+  "areas": [
+    "Hiranandani Gardens",
+    "Chandivali",
+    "IIT Bombay side",
+    "Powai Lake road",
+    "Raheja Vihar",
+    "Saki Vihar Road"
+  ],
+  "nearby": [
+    "pest-control-services-kanjurmarg",
+    "pest-control-service-vikhroli",
+    "pest-control-services-andheri",
+    "pest-control-services-ghatkopar"
+  ]
+}

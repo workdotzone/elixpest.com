@@ -1,0 +1,176 @@
+{
+  "slug": "pest-control-services-dharavi",
+  "name": "Dharavi",
+  "title": "Pest Control Services in Dharavi",
+  "h1": "Pest Control Services in Dharavi",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pest Control in Dharavi"
+    },
+    {
+      "type": "p",
+      "text": "Dharavi is one of the busiest small-business areas in India. Potters, leather makers, tailors and food producers work next to family homes."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/uploads/2026/03/pest-control-services.webp",
+      "alt": "Pest control technicians in Dharavi"
+    },
+    {
+      "type": "p",
+      "text": "Space is limited and walls are shared, so we plan the work lane by lane where possible and keep each visit short."
+    },
+    {
+      "type": "h3",
+      "text": "Areas We Cover in Dharavi"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "90 Feet Road",
+        "60 Feet Road",
+        "Kumbharwada",
+        "Dharavi Koliwada",
+        "Sion-Bandra Link Road",
+        "Mahim station side"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Homes in shared lanes"
+    },
+    {
+      "type": "p",
+      "text": "Store water in covered drums and keep food in tins. For bed bugs and cockroaches, treating a group of rooms in one round works much better than one room at a time."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/flats-pest-control.jpg",
+      "alt": "Pest control for flats in Dharavi"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/housing-society-pest.jpg",
+      "alt": "Pest control for housing societies in Dharavi"
+    },
+    {
+      "type": "h3",
+      "text": "Book Your Time Now!"
+    },
+    {
+      "type": "h3",
+      "text": "Food, leather and textile units"
+    },
+    {
+      "type": "p",
+      "text": "Food makers need gel and traps kept away from preparation areas. Leather and cloth stock should be kept dry and off the floor."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/food-processing-plants.jpg",
+      "alt": "Pest control for food units in Dharavi"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/manufacturing-plant.jpg",
+      "alt": "Pest control for workshops and factories in Dharavi"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/food-retails-shop.jpg",
+      "alt": "Pest control for food shops in Dharavi"
+    },
+    {
+      "type": "h2",
+      "text": "Common Pests in Dharavi"
+    },
+    {
+      "type": "h3",
+      "text": "Rodent Control in Dharavi"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/rodent-control-services.jpg",
+      "alt": "Rodent control in Dharavi"
+    },
+    {
+      "type": "p",
+      "text": "Traps are safer than loose bait where children play and food is made. Read more about our rodent treatment.",
+      "links": [
+        {
+          "text": "rodent treatment",
+          "to": "/rodent-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Mosquito Control in Dharavi"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/mosquito-pest-control.jpg",
+      "alt": "Mosquito control in Dharavi"
+    },
+    {
+      "type": "p",
+      "text": "Covered water drums are the single most useful step. Read more about our mosquito treatment.",
+      "links": [
+        {
+          "text": "mosquito treatment",
+          "to": "/mosquito-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Bed Bug Control in Dharavi"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/bedbug-pest-control.jpg",
+      "alt": "Bed Bug control in Dharavi"
+    },
+    {
+      "type": "p",
+      "text": "Bedding, wall cracks and wooden lofts must all be treated on the same day. Read more about our bed bug treatment.",
+      "links": [
+        {
+          "text": "bed bug treatment",
+          "to": "/bed-bugs-pest-control"
+        }
+      ]
+    }
+  ],
+  "description": "Pest control in Dharavi for homes, leather and food units and shops: rodent, cockroach, bed bug and mosquito treatment.",
+  "faq": [
+    {
+      "q": "Can several rooms book together?",
+      "a": "Yes. Neighbours can book one round, and it gives a better result for everyone."
+    },
+    {
+      "q": "Is treatment suitable for a food-making unit?",
+      "a": "Yes. We use gel and traps away from preparation areas and work when production has stopped."
+    },
+    {
+      "q": "How long does one room take?",
+      "a": "It depends on the pest and the room, and the technician will tell you after a quick inspection."
+    }
+  ],
+  "city": "Dharavi",
+  "areas": [
+    "90 Feet Road",
+    "60 Feet Road",
+    "Kumbharwada",
+    "Dharavi Koliwada",
+    "Sion-Bandra Link Road",
+    "Mahim station side"
+  ],
+  "nearby": [
+    "pest-control-services-sion",
+    "pest-control-services-mahim",
+    "pest-control-services-matunga",
+    "pest-control-services-bandra"
+  ]
+}

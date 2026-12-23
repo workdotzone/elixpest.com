@@ -1,0 +1,176 @@
+{
+  "slug": "pest-control-services-ram-mandir",
+  "name": "Ram Mandir",
+  "title": "Pest Control Services in Ram Mandir",
+  "h1": "Pest Control Services in Ram Mandir",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pest Control near Ram Mandir Station"
+    },
+    {
+      "type": "p",
+      "text": "Ram Mandir sits between Jogeshwari and Goregaon. New housing towers stand beside older colonies and industrial units, with the railway line and open drains running through the middle."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/uploads/2026/03/pest-control-services.webp",
+      "alt": "Pest control technicians in Ram Mandir"
+    },
+    {
+      "type": "p",
+      "text": "Building work and drains keep rats on the move, and new wood brought in for interiors can carry borer."
+    },
+    {
+      "type": "h3",
+      "text": "Areas We Cover in Ram Mandir"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Ram Mandir Road",
+        "Ram Mandir station east",
+        "Oshiwara industrial side",
+        "Bimbisar Nagar",
+        "Jawahar Nagar side",
+        "Relief Road side"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "New towers and older colonies"
+    },
+    {
+      "type": "p",
+      "text": "If your flat is being furnished, ask for the wall junctions and plywood to be treated before laminates are fixed. In older colonies, start with the kitchen drain and the bathroom duct."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/flats-pest-control.jpg",
+      "alt": "Pest control for flats in Ram Mandir"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/housing-society-pest.jpg",
+      "alt": "Pest control for housing societies in Ram Mandir"
+    },
+    {
+      "type": "h3",
+      "text": "Book Your Time Now!"
+    },
+    {
+      "type": "h3",
+      "text": "Industrial units and shops"
+    },
+    {
+      "type": "p",
+      "text": "Units near the station store packing material that rats like to nest in. Keep cartons off the floor and clear the back wall."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/manufacturing-plant.jpg",
+      "alt": "Pest control for workshops and factories in Ram Mandir"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/building-and-construction.jpg",
+      "alt": "Pest control for construction sites in Ram Mandir"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/food-retails-shop.jpg",
+      "alt": "Pest control for food shops in Ram Mandir"
+    },
+    {
+      "type": "h2",
+      "text": "Common Pests in Ram Mandir"
+    },
+    {
+      "type": "h3",
+      "text": "Rodent Control in Ram Mandir"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/rodent-control-services.jpg",
+      "alt": "Rodent control in Ram Mandir"
+    },
+    {
+      "type": "p",
+      "text": "Construction pushes rats into nearby buildings. Seal cable and pipe entries on the ground floor. Read more about our rodent treatment.",
+      "links": [
+        {
+          "text": "rodent treatment",
+          "to": "/rodent-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Wood Borer Control in Ram Mandir"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/wood-borer-control.jpg",
+      "alt": "Wood Borer control in Ram Mandir"
+    },
+    {
+      "type": "p",
+      "text": "Fine powder below new furniture is the usual first sign. Read more about our wood borer treatment.",
+      "links": [
+        {
+          "text": "wood borer treatment",
+          "to": "/wood-borer-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Mosquito Control in Ram Mandir"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/mosquito-pest-control.jpg",
+      "alt": "Mosquito control in Ram Mandir"
+    },
+    {
+      "type": "p",
+      "text": "Uncovered tanks and pits at building sites breed them quickly. Read more about our mosquito treatment.",
+      "links": [
+        {
+          "text": "mosquito treatment",
+          "to": "/mosquito-pest-control"
+        }
+      ]
+    }
+  ],
+  "description": "Pest control near Ram Mandir station between Goregaon and Jogeshwari: cockroach, rodent, termite and mosquito treatment for homes and units.",
+  "faq": [
+    {
+      "q": "Which side of Ram Mandir station do you cover?",
+      "a": "Both sides, including Ram Mandir Road, Bimbisar Nagar and the Oshiwara industrial side."
+    },
+    {
+      "q": "Should a new flat have pest control before interiors?",
+      "a": "Yes. Treating walls and raw wood early is simpler than drilling later."
+    },
+    {
+      "q": "Why have rats increased near our building?",
+      "a": "Digging and demolition disturb their burrows. They move to the nearest shelter, so sealing and baiting should be done together."
+    }
+  ],
+  "city": "Ram Mandir",
+  "areas": [
+    "Ram Mandir Road",
+    "Ram Mandir station east",
+    "Oshiwara industrial side",
+    "Bimbisar Nagar",
+    "Jawahar Nagar side",
+    "Relief Road side"
+  ],
+  "nearby": [
+    "pest-control-services-goregaon",
+    "pest-control-services-jogeshwari",
+    "pest-control-services-andheri",
+    "pest-control-services-malad"
+  ]
+}

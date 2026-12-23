@@ -32,6 +32,10 @@
     "name": "Borivali"
   },
   {
+    "slug": "pest-control-services-gorai",
+    "name": "Gorai"
+  },
+  {
     "slug": "pest-control-services-kandivali",
     "name": "Kandivali"
   },
@@ -44,12 +48,24 @@
     "name": "Goregaon"
   },
   {
+    "slug": "pest-control-services-ram-mandir",
+    "name": "Ram Mandir"
+  },
+  {
     "slug": "pest-control-services-jogeshwari",
     "name": "Jogeshwari"
   },
   {
     "slug": "pest-control-services-andheri",
     "name": "Andheri"
+  },
+  {
+    "slug": "pest-control-services-lokhandwala",
+    "name": "Lokhandwala"
+  },
+  {
+    "slug": "pest-control-services-sakinaka",
+    "name": "Sakinaka"
   },
   {
     "slug": "pest-control-services-vile-parle",
@@ -92,8 +108,20 @@
     "name": "Lower Parel"
   },
   {
+    "slug": "pest-control-services-parel",
+    "name": "Parel"
+  },
+  {
     "slug": "pest-control-services-mumbai-central",
     "name": "Mumbai Central"
+  },
+  {
+    "slug": "pest-control-services-tardeo",
+    "name": "Tardeo"
+  },
+  {
+    "slug": "pest-control-services-nepean-sea-road",
+    "name": "Nepean Sea Road"
   },
   {
     "slug": "pest-control-services-grant-road",
@@ -104,8 +132,16 @@
     "name": "Fort"
   },
   {
+    "slug": "pest-control-services-colaba",
+    "name": "Colaba"
+  },
+  {
     "slug": "pest-control-services-marine-lines",
     "name": "Marine Lines"
+  },
+  {
+    "slug": "pest-control-services-kalbadevi",
+    "name": "Kalbadevi"
   },
   {
     "slug": "pest-control-services-charni-road",
@@ -132,12 +168,64 @@
     "name": "Chembur"
   },
   {
+    "slug": "pest-control-services-tilak-nagar",
+    "name": "Tilak Nagar"
+  },
+  {
+    "slug": "pest-control-services-chunabhatti",
+    "name": "Chunabhatti"
+  },
+  {
+    "slug": "pest-control-services-govandi",
+    "name": "Govandi"
+  },
+  {
+    "slug": "pest-control-services-mankhurd",
+    "name": "Mankhurd"
+  },
+  {
     "slug": "pest-control-services-sion",
     "name": "Sion"
   },
   {
+    "slug": "pest-control-services-gtb-nagar",
+    "name": "GTB Nagar"
+  },
+  {
+    "slug": "pest-control-services-kings-circle",
+    "name": "King's Circle"
+  },
+  {
+    "slug": "pest-control-services-dharavi",
+    "name": "Dharavi"
+  },
+  {
+    "slug": "pest-control-services-wadala",
+    "name": "Wadala"
+  },
+  {
+    "slug": "pest-control-services-sewri",
+    "name": "Sewri"
+  },
+  {
+    "slug": "pest-control-services-cotton-green",
+    "name": "Cotton Green"
+  },
+  {
+    "slug": "pest-control-services-reay-road",
+    "name": "Reay Road"
+  },
+  {
+    "slug": "pest-control-services-dockyard-road",
+    "name": "Dockyard Road"
+  },
+  {
     "slug": "pest-control-services-mulund",
     "name": "Mulund"
+  },
+  {
+    "slug": "pest-control-services-nahur",
+    "name": "Nahur"
   },
   {
     "slug": "pest-control-services-bhandup",
@@ -146,6 +234,10 @@
   {
     "slug": "pest-control-services-kanjurmarg",
     "name": "Kanjurmarg"
+  },
+  {
+    "slug": "pest-control-services-powai",
+    "name": "Powai"
   },
   {
     "slug": "pest-control-services-kalwa",

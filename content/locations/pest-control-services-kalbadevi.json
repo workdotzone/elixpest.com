@@ -1,0 +1,176 @@
+{
+  "slug": "pest-control-services-kalbadevi",
+  "name": "Kalbadevi",
+  "title": "Pest Control Services in Kalbadevi",
+  "h1": "Pest Control Services in Kalbadevi",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pest Control in Kalbadevi and Bhuleshwar"
+    },
+    {
+      "type": "p",
+      "text": "Kalbadevi is a historic trading district of cloth, jewellery, paper and utensil shops. Many buildings are over a hundred years old, with timber beams and narrow staircases."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/uploads/2026/03/pest-control-services.webp",
+      "alt": "Pest control technicians in Kalbadevi"
+    },
+    {
+      "type": "p",
+      "text": "Rats, termites and cockroaches all find shelter in the old wood, false lofts and packed store rooms."
+    },
+    {
+      "type": "h3",
+      "text": "Areas We Cover in Kalbadevi"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Kalbadevi Road",
+        "Bhuleshwar",
+        "Zaveri Bazaar",
+        "Mangaldas Market",
+        "Princess Street",
+        "Dhobi Talao side"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Homes in old buildings"
+    },
+    {
+      "type": "p",
+      "text": "Tell us which beams and floors are original. We inspect them before drilling anything, and we ask the building’s permission for shared areas."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/flats-pest-control.jpg",
+      "alt": "Pest control for flats in Kalbadevi"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/housing-society-pest.jpg",
+      "alt": "Pest control for housing societies in Kalbadevi"
+    },
+    {
+      "type": "h3",
+      "text": "Book Your Time Now!"
+    },
+    {
+      "type": "h3",
+      "text": "Cloth, paper and jewellery shops"
+    },
+    {
+      "type": "p",
+      "text": "Paper and cloth are food for termites and nesting material for rats. We usually work on Sunday or after closing, when aisles are clear."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/supermarkets-hypermarket.jpg",
+      "alt": "Pest control for shops and showrooms in Kalbadevi"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/food-retails-shop.jpg",
+      "alt": "Pest control for food shops in Kalbadevi"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/logistics-supply-chain.jpg",
+      "alt": "Pest control for godowns in Kalbadevi"
+    },
+    {
+      "type": "h2",
+      "text": "Common Pests in Kalbadevi"
+    },
+    {
+      "type": "h3",
+      "text": "Rodent Control in Kalbadevi"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/rodent-control-services.jpg",
+      "alt": "Rodent control in Kalbadevi"
+    },
+    {
+      "type": "p",
+      "text": "Lofts full of old packing should be cleared first. Traps then work within days. Read more about our rodent treatment.",
+      "links": [
+        {
+          "text": "rodent treatment",
+          "to": "/rodent-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Termite Control in Kalbadevi"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/post-pre-termite-control.jpg",
+      "alt": "Termite control in Kalbadevi"
+    },
+    {
+      "type": "p",
+      "text": "Look for mud lines where beams enter the wall. Read more about our termite treatment.",
+      "links": [
+        {
+          "text": "termite treatment",
+          "to": "/termite-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Bed Bug Control in Kalbadevi"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/bedbug-pest-control.jpg",
+      "alt": "Bed Bug control in Kalbadevi"
+    },
+    {
+      "type": "p",
+      "text": "Guest houses should keep one treated room free to rotate guests. Read more about our bed bug treatment.",
+      "links": [
+        {
+          "text": "bed bug treatment",
+          "to": "/bed-bugs-pest-control"
+        }
+      ]
+    }
+  ],
+  "description": "Pest control in Kalbadevi and Bhuleshwar for market shops, old buildings and guest houses: rodent, termite, cockroach and bed bug treatment.",
+  "faq": [
+    {
+      "q": "Can you work when the market is closed?",
+      "a": "Yes. We are open every day, so evenings and Sundays can be planned."
+    },
+    {
+      "q": "Is it safe to drill in a very old building?",
+      "a": "We inspect first and avoid weak beams. If the structure looks unsafe, we will tell you to have it checked before treatment."
+    },
+    {
+      "q": "How do we protect paper and cloth stock?",
+      "a": "Raise it off the floor, leave a gap from the wall and have the shelves checked for termites every year."
+    }
+  ],
+  "city": "Kalbadevi",
+  "areas": [
+    "Kalbadevi Road",
+    "Bhuleshwar",
+    "Zaveri Bazaar",
+    "Mangaldas Market",
+    "Princess Street",
+    "Dhobi Talao side"
+  ],
+  "nearby": [
+    "pest-control-services-marine-lines",
+    "pest-control-services-charni-road",
+    "pest-control-services-masjid-bandar",
+    "pest-control-services-cst"
+  ]
+}

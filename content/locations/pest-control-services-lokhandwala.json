@@ -1,0 +1,176 @@
+{
+  "slug": "pest-control-services-lokhandwala",
+  "name": "Lokhandwala",
+  "title": "Pest Control Services in Lokhandwala",
+  "h1": "Pest Control Services in Lokhandwala",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pest Control in Lokhandwala, Andheri West"
+    },
+    {
+      "type": "p",
+      "text": "Lokhandwala is a dense mix of older societies, newer towers, cafes and shops, with a belt of mangroves to the west. Homes here are often redecorated or rented out, so furniture moves in and out frequently."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/uploads/2026/03/pest-control-services.webp",
+      "alt": "Pest control technicians in Lokhandwala"
+    },
+    {
+      "type": "p",
+      "text": "That movement spreads bed bugs and wood borer, while the mangrove side adds mosquitoes in the evening."
+    },
+    {
+      "type": "h3",
+      "text": "Areas We Cover in Lokhandwala"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Lokhandwala Complex",
+        "Oshiwara",
+        "Swami Samarth Nagar",
+        "Back Road",
+        "Four Bungalows side",
+        "Millat Nagar"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Rented flats and older societies"
+    },
+    {
+      "type": "p",
+      "text": "Before a new tenant moves in, an empty flat is the easiest time to treat wardrobes, bed boxes and kitchen cabinets. In older buildings, ask for the drain line to be checked too."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/flats-pest-control.jpg",
+      "alt": "Pest control for flats in Lokhandwala"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/housing-society-pest.jpg",
+      "alt": "Pest control for housing societies in Lokhandwala"
+    },
+    {
+      "type": "h3",
+      "text": "Book Your Time Now!"
+    },
+    {
+      "type": "h3",
+      "text": "Cafes, salons and studios"
+    },
+    {
+      "type": "p",
+      "text": "Small food outlets sit close together here, so one untreated kitchen can feed the rest. We work before opening or after closing."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/restaurant-pest.jpg",
+      "alt": "Pest control for restaurants in Lokhandwala"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/food-retails-shop.jpg",
+      "alt": "Pest control for food shops in Lokhandwala"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/supermarkets-hypermarket.jpg",
+      "alt": "Pest control for shops and showrooms in Lokhandwala"
+    },
+    {
+      "type": "h2",
+      "text": "Common Pests in Lokhandwala"
+    },
+    {
+      "type": "h3",
+      "text": "Bed Bug Control in Lokhandwala"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/bedbug-pest-control.jpg",
+      "alt": "Bed Bug control in Lokhandwala"
+    },
+    {
+      "type": "p",
+      "text": "Used sofas and rented furniture are a common way in. Have them checked before they enter the bedroom. Read more about our bed bug treatment.",
+      "links": [
+        {
+          "text": "bed bug treatment",
+          "to": "/bed-bugs-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Mosquito Control in Lokhandwala"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/mosquito-pest-control.jpg",
+      "alt": "Mosquito control in Lokhandwala"
+    },
+    {
+      "type": "p",
+      "text": "Mesh on the mangrove-facing windows and dry balcony trays make the biggest difference. Read more about our mosquito treatment.",
+      "links": [
+        {
+          "text": "mosquito treatment",
+          "to": "/mosquito-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Termite Control in Lokhandwala"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/post-pre-termite-control.jpg",
+      "alt": "Termite control in Lokhandwala"
+    },
+    {
+      "type": "p",
+      "text": "Older ground-floor flats with wooden panelling should have the skirting line inspected every year. Read more about our termite treatment.",
+      "links": [
+        {
+          "text": "termite treatment",
+          "to": "/termite-pest-control"
+        }
+      ]
+    }
+  ],
+  "description": "Pest control in Lokhandwala and Oshiwara, Andheri West, for flats, salons, cafes and studios: cockroach, bed bug, mosquito and termite treatment.",
+  "faq": [
+    {
+      "q": "Do you treat empty flats before a tenant moves in?",
+      "a": "Yes. It is the best time, because cabinets and wardrobes are clear and the rooms can be aired properly."
+    },
+    {
+      "q": "Is Oshiwara covered?",
+      "a": "Yes. We visit Oshiwara, Millat Nagar and Swami Samarth Nagar along with Lokhandwala Complex."
+    },
+    {
+      "q": "Should the whole building be treated for mosquitoes?",
+      "a": "It helps. Tanks, gutters and the compound are shared, so treating one flat alone gives limited relief."
+    }
+  ],
+  "city": "Lokhandwala",
+  "areas": [
+    "Lokhandwala Complex",
+    "Oshiwara",
+    "Swami Samarth Nagar",
+    "Back Road",
+    "Four Bungalows side",
+    "Millat Nagar"
+  ],
+  "nearby": [
+    "pest-control-services-andheri",
+    "pest-control-services-jogeshwari",
+    "pest-control-services-juhu",
+    "pest-control-services-goregaon"
+  ]
+}

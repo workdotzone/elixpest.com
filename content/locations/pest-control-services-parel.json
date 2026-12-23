@@ -1,0 +1,176 @@
+{
+  "slug": "pest-control-services-parel",
+  "name": "Parel",
+  "title": "Pest Control Services in Parel",
+  "h1": "Pest Control Services in Parel",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pest Control in Parel and Lalbaug"
+    },
+    {
+      "type": "p",
+      "text": "Parel has gone from mills and chawls to towers and large hospitals, but much of the old housing in Lalbaug and Bhoiwada is still lived in."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/uploads/2026/03/pest-control-services.webp",
+      "alt": "Pest control technicians in Parel"
+    },
+    {
+      "type": "p",
+      "text": "Many visitors also stay nearby during hospital treatment, so guest rooms change occupants often."
+    },
+    {
+      "type": "h3",
+      "text": "Areas We Cover in Parel"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Parel station",
+        "Lalbaug",
+        "Parel Village",
+        "Bhoiwada",
+        "Dr Ambedkar Road",
+        "Dr E Borges Road"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Chawls and new towers"
+    },
+    {
+      "type": "p",
+      "text": "Chawls need the passage, toilets and rooms treated together. In towers, the service duct and parking level are the places to inspect first."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/flats-pest-control.jpg",
+      "alt": "Pest control for flats in Parel"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/housing-society-pest.jpg",
+      "alt": "Pest control for housing societies in Parel"
+    },
+    {
+      "type": "h3",
+      "text": "Book Your Time Now!"
+    },
+    {
+      "type": "h3",
+      "text": "Hospitals, guest rooms and spice shops"
+    },
+    {
+      "type": "p",
+      "text": "Guest rooms should have bed joints checked at every change of linen. Masala and grain shops in Lalbaug need sealed bins and regular checks for stored-food insects."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/hospitals-clinics.jpg",
+      "alt": "Pest control for clinics and hospitals in Parel"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/food-retails-shop.jpg",
+      "alt": "Pest control for food shops in Parel"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/building-and-construction.jpg",
+      "alt": "Pest control for construction sites in Parel"
+    },
+    {
+      "type": "h2",
+      "text": "Common Pests in Parel"
+    },
+    {
+      "type": "h3",
+      "text": "Bed Bug Control in Parel"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/bedbug-pest-control.jpg",
+      "alt": "Bed Bug control in Parel"
+    },
+    {
+      "type": "p",
+      "text": "Guest beds and folding cots used by families deserve a regular check. Read more about our bed bug treatment.",
+      "links": [
+        {
+          "text": "bed bug treatment",
+          "to": "/bed-bugs-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Rodent Control in Parel"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/rodent-control-services.jpg",
+      "alt": "Rodent control in Parel"
+    },
+    {
+      "type": "p",
+      "text": "Festival season brings more food waste. Add checks around those weeks. Read more about our rodent treatment.",
+      "links": [
+        {
+          "text": "rodent treatment",
+          "to": "/rodent-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Cockroach Control in Parel"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/pest-control-for-cockroach.jpg",
+      "alt": "Cockroach control in Parel"
+    },
+    {
+      "type": "p",
+      "text": "Common sinks and drains in chawls should be treated after everyone has finished for the night. Read more about our cockroach treatment.",
+      "links": [
+        {
+          "text": "cockroach treatment",
+          "to": "/cockroach-pest-control"
+        }
+      ]
+    }
+  ],
+  "description": "Pest control in Parel and Lalbaug for towers, chawls, hospitals and shops: cockroach, bed bug, rodent and termite treatment.",
+  "faq": [
+    {
+      "q": "Do you cover Lalbaug?",
+      "a": "Yes, along with Bhoiwada, Parel Village and the hospital area."
+    },
+    {
+      "q": "Can you treat guest rooms used by patients’ families?",
+      "a": "Yes. Tell us if anyone is unwell or recovering, so we can choose the method and timing with care."
+    },
+    {
+      "q": "Is Lower Parel the same page?",
+      "a": "No. Lower Parel has its own page, because offices and malls there need a different plan."
+    }
+  ],
+  "city": "Parel",
+  "areas": [
+    "Parel station",
+    "Lalbaug",
+    "Parel Village",
+    "Bhoiwada",
+    "Dr Ambedkar Road",
+    "Dr E Borges Road"
+  ],
+  "nearby": [
+    "pest-control-services-lower-parel",
+    "pest-control-services-dadar",
+    "pest-control-services-sewri",
+    "pest-control-services-prabhadevi"
+  ]
+}

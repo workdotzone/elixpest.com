@@ -92,10 +92,10 @@ export default function Header() {
       ],
     ],
     locationColumns = [
-      ["Virar", "Nalasopara", "Naigaon", "Vasai", "Bhayandar", "Mira Road", "Dahisar"],
-      ["Borivali", "Kandivali", "Malad", "Goregaon", "Jogeshwari", "Andheri", "Vile Parle"],
-      ["Juhu", "Santacruz", "Khar", "Bandra", "Mahim", "Matunga", "Dadar"],
-      ["Thane", "Kurla", "Chembur", "Mulund", "Bhandup", "Kalyan", "Vashi"],
+      ["Virar", "Nalasopara", "Naigaon", "Vasai", "Bhayandar", "Mira Road", "Dahisar", "Powai", "Lokhandwala"],
+      ["Borivali", "Kandivali", "Malad", "Goregaon", "Jogeshwari", "Andheri", "Vile Parle", "Sakinaka", "Colaba"],
+      ["Juhu", "Santacruz", "Khar", "Bandra", "Mahim", "Matunga", "Dadar", "Parel", "Wadala"],
+      ["Thane", "Kurla", "Chembur", "Mulund", "Bhandup", "Kalyan", "Vashi", "Dharavi", "Govandi"],
     ],
     slugify = (e: string) => e.toLowerCase().replace(/\s+/g, "-"),
     socials = [
@@ -633,6 +633,12 @@ export default function Header() {
                         </div>
                       ))}
                     </div>
+                    <Link
+                      href="/locations"
+                      className="block text-center text-theme-colored2 font-semibold text-[13px] pb-5"
+                    >
+                      View all locations »
+                    </Link>
                   </div>
                 </li>
                 <NavLink label="Book Now" path="/booknow" active={true} linkColor={linkColor} />
@@ -862,6 +868,11 @@ export default function Header() {
                     </Link>
                   </li>
                 ))}
+                <li style={{ padding: "6px 0" }}>
+                  <Link href="/locations" className="text-theme-colored2 font-semibold text-[13px]">
+                    View all locations »
+                  </Link>
+                </li>
               </ul>
             )}
           </li>

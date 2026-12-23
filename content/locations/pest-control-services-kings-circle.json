@@ -1,0 +1,176 @@
+{
+  "slug": "pest-control-services-kings-circle",
+  "name": "King's Circle",
+  "title": "Pest Control Services in King's Circle",
+  "h1": "Pest Control Services in King's Circle",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pest Control in King's Circle"
+    },
+    {
+      "type": "p",
+      "text": "King's Circle is a busy junction between Matunga and Sion, with old residential buildings, popular eateries and cloth shops around Gandhi Market."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/uploads/2026/03/pest-control-services.webp",
+      "alt": "Pest control technicians in King's Circle"
+    },
+    {
+      "type": "p",
+      "text": "Buildings here often have a food business on the ground floor and homes above, so pests move up through the same pipes."
+    },
+    {
+      "type": "h3",
+      "text": "Areas We Cover in King's Circle"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "King’s Circle station",
+        "Maheshwari Udyan",
+        "Gandhi Market side",
+        "Bhaudaji Road",
+        "Matunga East",
+        "Sion Circle side"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Flats above shops"
+    },
+    {
+      "type": "p",
+      "text": "Ask the shop below when it was last treated. Doing the shop, the duct and the flats in one round gives a far better result than taking turns."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/flats-pest-control.jpg",
+      "alt": "Pest control for flats in King's Circle"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/housing-society-pest.jpg",
+      "alt": "Pest control for housing societies in King's Circle"
+    },
+    {
+      "type": "h3",
+      "text": "Book Your Time Now!"
+    },
+    {
+      "type": "h3",
+      "text": "Eateries, sweet shops and cloth stores"
+    },
+    {
+      "type": "p",
+      "text": "Kitchens need gel and drain treatment. Cloth stores need dry shelves, regular airing and checks behind the cartons."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/restaurant-pest.jpg",
+      "alt": "Pest control for restaurants in King's Circle"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/food-retails-shop.jpg",
+      "alt": "Pest control for food shops in King's Circle"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/supermarkets-hypermarket.jpg",
+      "alt": "Pest control for shops and showrooms in King's Circle"
+    },
+    {
+      "type": "h2",
+      "text": "Common Pests in King's Circle"
+    },
+    {
+      "type": "h3",
+      "text": "Cockroach Control in King's Circle"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/pest-control-for-cockroach.jpg",
+      "alt": "Cockroach control in King's Circle"
+    },
+    {
+      "type": "p",
+      "text": "Kitchen ducts linking shops and flats are the main route. Read more about our cockroach treatment.",
+      "links": [
+        {
+          "text": "cockroach treatment",
+          "to": "/cockroach-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Termite Control in King's Circle"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/post-pre-termite-control.jpg",
+      "alt": "Termite control in King's Circle"
+    },
+    {
+      "type": "p",
+      "text": "Wooden shelving fixed to damp walls should be checked after each monsoon. Read more about our termite treatment.",
+      "links": [
+        {
+          "text": "termite treatment",
+          "to": "/termite-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Bed Bug Control in King's Circle"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/bedbug-pest-control.jpg",
+      "alt": "Bed Bug control in King's Circle"
+    },
+    {
+      "type": "p",
+      "text": "Older wooden beds with deep joints need two careful visits. Read more about our bed bug treatment.",
+      "links": [
+        {
+          "text": "bed bug treatment",
+          "to": "/bed-bugs-pest-control"
+        }
+      ]
+    }
+  ],
+  "description": "Pest control in King's Circle, Matunga East, for flats, eateries and cloth shops: cockroach, termite, bed bug and rodent treatment.",
+  "faq": [
+    {
+      "q": "Do you cover Matunga East as well?",
+      "a": "Yes. King's Circle, Matunga East and Gandhi Market are treated on the same route."
+    },
+    {
+      "q": "How can a cloth shop avoid pest damage?",
+      "a": "Keep stock off the floor, leave space behind shelves and check cartons as they arrive."
+    },
+    {
+      "q": "Can the shop and the flats above be treated together?",
+      "a": "Yes. We can plan the shop after closing and the flats earlier the same day."
+    }
+  ],
+  "city": "King's Circle",
+  "areas": [
+    "King’s Circle station",
+    "Maheshwari Udyan",
+    "Gandhi Market side",
+    "Bhaudaji Road",
+    "Matunga East",
+    "Sion Circle side"
+  ],
+  "nearby": [
+    "pest-control-services-matunga",
+    "pest-control-services-sion",
+    "pest-control-services-gtb-nagar",
+    "pest-control-services-dadar"
+  ]
+}

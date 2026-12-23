@@ -1,0 +1,176 @@
+{
+  "slug": "pest-control-services-gorai",
+  "name": "Gorai",
+  "title": "Pest Control Services in Gorai",
+  "h1": "Pest Control Services in Gorai",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pest Control in Gorai, Borivali West"
+    },
+    {
+      "type": "p",
+      "text": "Gorai has two sides. The housing colonies near Borivali are closely built, while the village and beach side across the creek has bungalows, farms and small resorts."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/uploads/2026/03/pest-control-services.webp",
+      "alt": "Pest control technicians in Gorai"
+    },
+    {
+      "type": "p",
+      "text": "Mangroves and creek water bring mosquitoes to both, and sandy, damp soil makes termites a concern for ground-level buildings."
+    },
+    {
+      "type": "h3",
+      "text": "Areas We Cover in Gorai"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Gorai 1 and Gorai 2",
+        "Gorai village",
+        "Pepsi Garden area",
+        "Gorai creek side",
+        "Charkop border",
+        "Gorai beach road"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Colony flats and row houses"
+    },
+    {
+      "type": "p",
+      "text": "Many homes here are low-rise with shared drains. Cockroaches and rats follow the drain line, so neighbours get better results when a full row is treated together."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/flats-pest-control.jpg",
+      "alt": "Pest control for flats in Gorai"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/housing-society-pest.jpg",
+      "alt": "Pest control for housing societies in Gorai"
+    },
+    {
+      "type": "h3",
+      "text": "Book Your Time Now!"
+    },
+    {
+      "type": "h3",
+      "text": "Beach stays, bungalows and shops"
+    },
+    {
+      "type": "p",
+      "text": "Weekend properties stay closed for days, which gives pests time to settle. A visit before the busy season helps prevent complaints from guests."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/restaurant-pest.jpg",
+      "alt": "Pest control for restaurants in Gorai"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/food-retails-shop.jpg",
+      "alt": "Pest control for food shops in Gorai"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/building-and-construction.jpg",
+      "alt": "Pest control for construction sites in Gorai"
+    },
+    {
+      "type": "h2",
+      "text": "Common Pests in Gorai"
+    },
+    {
+      "type": "h3",
+      "text": "Mosquito Control in Gorai"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/mosquito-pest-control.jpg",
+      "alt": "Mosquito control in Gorai"
+    },
+    {
+      "type": "p",
+      "text": "Creek-side homes need mesh on windows and regular larvicide in drains and tanks. Read more about our mosquito treatment.",
+      "links": [
+        {
+          "text": "mosquito treatment",
+          "to": "/mosquito-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Termite Control in Gorai"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/post-pre-termite-control.jpg",
+      "alt": "Termite control in Gorai"
+    },
+    {
+      "type": "p",
+      "text": "Wooden frames touching the ground should be checked before and after the monsoon. Read more about our termite treatment.",
+      "links": [
+        {
+          "text": "termite treatment",
+          "to": "/termite-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Rodent Control in Gorai"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/rodent-control-services.jpg",
+      "alt": "Rodent control in Gorai"
+    },
+    {
+      "type": "p",
+      "text": "Garden waste and stored material near the wall give rats cover. Read more about our rodent treatment.",
+      "links": [
+        {
+          "text": "rodent treatment",
+          "to": "/rodent-pest-control"
+        }
+      ]
+    }
+  ],
+  "description": "Pest control in Gorai, Borivali West, for housing colonies, bungalows and beach stays: mosquito, termite, rodent and cockroach treatment.",
+  "faq": [
+    {
+      "q": "Do you travel to the Gorai beach side?",
+      "a": "Yes. Tell us the exact spot when booking so we can plan the travel time."
+    },
+    {
+      "q": "When should a bungalow be treated for termites?",
+      "a": "Before the monsoon is a good time, with a check afterwards. Damp wood shows signs first."
+    },
+    {
+      "q": "How can a row of houses share one treatment?",
+      "a": "Neighbours can book together. We treat the shared drain and each home on the same day."
+    }
+  ],
+  "city": "Gorai",
+  "areas": [
+    "Gorai 1 and Gorai 2",
+    "Gorai village",
+    "Pepsi Garden area",
+    "Gorai creek side",
+    "Charkop border",
+    "Gorai beach road"
+  ],
+  "nearby": [
+    "pest-control-services-borivali",
+    "pest-control-services-dahisar",
+    "pest-control-services-kandivali",
+    "pest-control-services-bhayandar"
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "slug": "pest-control-services-dockyard-road",
+  "name": "Dockyard Road",
+  "title": "Pest Control Services in Dockyard Road",
+  "h1": "Pest Control Services in Dockyard Road",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pest Control in Dockyard Road and Mazgaon"
+    },
+    {
+      "type": "p",
+      "text": "Dockyard Road and Mazgaon hold some of the older residential lanes of the island city, with bungalows, chapels, schools and mid-rise flats close to the docks."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/uploads/2026/03/pest-control-services.webp",
+      "alt": "Pest control technicians in Dockyard Road"
+    },
+    {
+      "type": "p",
+      "text": "Old timber and damp walls attract termites, and dock-side stores keep rats active at night."
+    },
+    {
+      "type": "h3",
+      "text": "Areas We Cover in Dockyard Road"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Dockyard Road station",
+        "Mazgaon",
+        "Mazgaon Hill",
+        "Nawab Tank Road",
+        "Gunpowder Road",
+        "Dr Mascarenhas Road"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Older flats and bungalows"
+    },
+    {
+      "type": "p",
+      "text": "Wooden staircases, floors and windows are worth protecting. We drill in hidden places and seal the holes, so the look of the wood is kept."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/flats-pest-control.jpg",
+      "alt": "Pest control for flats in Dockyard Road"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/residential/housing-society-pest.jpg",
+      "alt": "Pest control for housing societies in Dockyard Road"
+    },
+    {
+      "type": "h3",
+      "text": "Book Your Time Now!"
+    },
+    {
+      "type": "h3",
+      "text": "Schools, offices and dock-side stores"
+    },
+    {
+      "type": "p",
+      "text": "Schools are best treated in the holidays, with classrooms aired before they reopen. Offices with paper records should have shelves checked for termites."
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/schools-private-institutions.jpg",
+      "alt": "Pest control for schools and institutions in Dockyard Road"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/government-office.jpg",
+      "alt": "Pest control for offices in Dockyard Road"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/industry/logistics-supply-chain.jpg",
+      "alt": "Pest control for godowns in Dockyard Road"
+    },
+    {
+      "type": "h2",
+      "text": "Common Pests in Dockyard Road"
+    },
+    {
+      "type": "h3",
+      "text": "Termite Control in Dockyard Road"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/post-pre-termite-control.jpg",
+      "alt": "Termite control in Dockyard Road"
+    },
+    {
+      "type": "p",
+      "text": "Listen for a hollow sound in stair rails and window frames. Read more about our termite treatment.",
+      "links": [
+        {
+          "text": "termite treatment",
+          "to": "/termite-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Rodent Control in Dockyard Road"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/rodent-control-services.jpg",
+      "alt": "Rodent control in Dockyard Road"
+    },
+    {
+      "type": "p",
+      "text": "Night activity near stores can be reduced with outdoor bait stations along the wall. Read more about our rodent treatment.",
+      "links": [
+        {
+          "text": "rodent treatment",
+          "to": "/rodent-pest-control"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Cockroach Control in Dockyard Road"
+    },
+    {
+      "type": "img",
+      "src": "/wp-content/themes/elixpest/images/pest-control/services/pest-control-for-cockroach.jpg",
+      "alt": "Cockroach control in Dockyard Road"
+    },
+    {
+      "type": "p",
+      "text": "Old bathroom traps without covers are the main entry. Fit mesh once they are treated. Read more about our cockroach treatment.",
+      "links": [
+        {
+          "text": "cockroach treatment",
+          "to": "/cockroach-pest-control"
+        }
+      ]
+    }
+  ],
+  "description": "Pest control in Dockyard Road and Mazgaon for heritage homes, flats, schools and offices: termite, cockroach, rodent and bed bug treatment.",
+  "faq": [
+    {
+      "q": "Will termite treatment damage old woodwork?",
+      "a": "The holes are small, made in less visible places and sealed afterwards."
+    },
+    {
+      "q": "When is the best time to treat a school?",
+      "a": "During holidays or a long weekend, so rooms can be aired before children return."
+    },
+    {
+      "q": "Do you cover Mazgaon?",
+      "a": "Yes. Mazgaon, Nawab Tank Road and the Dockyard station area are all covered."
+    }
+  ],
+  "city": "Dockyard Road",
+  "areas": [
+    "Dockyard Road station",
+    "Mazgaon",
+    "Mazgaon Hill",
+    "Nawab Tank Road",
+    "Gunpowder Road",
+    "Dr Mascarenhas Road"
+  ],
+  "nearby": [
+    "pest-control-services-reay-road",
+    "pest-control-services-masjid-bandar",
+    "pest-control-service-byculla",
+    "pest-control-services-cst"
+  ]
+}
